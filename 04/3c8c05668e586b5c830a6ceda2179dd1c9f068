@@ -1,0 +1,4684 @@
+packages/agent-core/README.md
+  h_b98c004121ae66 1-571
+packages/agent-core/dist/agent-loop.d.ts
+  h_b98c004121ae66 1-55
+packages/agent-core/dist/agent-loop.d.ts.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/agent-loop.js
+  h_b98c004121ae66 1-675
+packages/agent-core/dist/agent-loop.js.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/agent.d.ts
+  h_b98c004121ae66 1-144
+packages/agent-core/dist/agent.d.ts.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/agent.js
+  h_b98c004121ae66 1-441
+packages/agent-core/dist/agent.js.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/index.d.ts
+  h_b98c004121ae66 1-6
+packages/agent-core/dist/index.d.ts.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/index.js
+  h_b98c004121ae66 1-6
+packages/agent-core/dist/index.js.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/proxy.d.ts
+  h_b98c004121ae66 1-69
+packages/agent-core/dist/proxy.d.ts.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/proxy.js
+  h_b98c004121ae66 1-301
+packages/agent-core/dist/proxy.js.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/stream-fn.d.ts
+  h_b98c004121ae66 1-10
+packages/agent-core/dist/stream-fn.d.ts.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/stream-fn.js
+  h_b98c004121ae66 1-17
+packages/agent-core/dist/stream-fn.js.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/types.d.ts
+  h_b98c004121ae66 1-503
+packages/agent-core/dist/types.d.ts.map
+  h_b98c004121ae66 1
+packages/agent-core/dist/types.js
+  h_b98c004121ae66 1-2
+packages/agent-core/dist/types.js.map
+  h_b98c004121ae66 1
+packages/agent-core/package.json
+  h_b98c004121ae66 1-50
+packages/ai/README.md
+  h_b98c004121ae66 1-2098
+packages/ai/dist/api/anthropic-messages.d.ts
+  h_b98c004121ae66 1-71
+packages/ai/dist/api/anthropic-messages.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/anthropic-messages.js
+  h_b98c004121ae66 1-1461
+packages/ai/dist/api/anthropic-messages.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/anthropic-messages.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/anthropic-messages.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/anthropic-messages.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/anthropic-messages.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/azure-openai-config.d.ts
+  h_b98c004121ae66 1-15
+packages/ai/dist/api/azure-openai-config.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/azure-openai-config.js
+  h_b98c004121ae66 1-76
+packages/ai/dist/api/azure-openai-config.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/azure-openai-responses.d.ts
+  h_b98c004121ae66 1-14
+packages/ai/dist/api/azure-openai-responses.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/azure-openai-responses.js
+  h_b98c004121ae66 1-184
+packages/ai/dist/api/azure-openai-responses.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/azure-openai-responses.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/azure-openai-responses.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/azure-openai-responses.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/azure-openai-responses.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/bedrock-converse-stream.d.ts
+  h_b98c004121ae66 1-38
+packages/ai/dist/api/bedrock-converse-stream.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/bedrock-converse-stream.js
+  h_b98c004121ae66 1-1206
+packages/ai/dist/api/bedrock-converse-stream.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/bedrock-converse-stream.lazy.d.ts
+  h_b98c004121ae66 1-16
+packages/ai/dist/api/bedrock-converse-stream.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/bedrock-converse-stream.lazy.js
+  h_b98c004121ae66 1-43
+packages/ai/dist/api/bedrock-converse-stream.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/classifier-shared.d.ts
+  h_b98c004121ae66 1-20
+packages/ai/dist/api/classifier-shared.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/classifier-shared.js
+  h_b98c004121ae66 1-46
+packages/ai/dist/api/classifier-shared.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/cloudflare-ai-binding.d.ts
+  h_b98c004121ae66 1-77
+packages/ai/dist/api/cloudflare-ai-binding.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/cloudflare-ai-binding.js
+  h_b98c004121ae66 1-72
+packages/ai/dist/api/cloudflare-ai-binding.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/cloudflare-workers-ai-system-one.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/cloudflare-workers-ai-system-one.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/cloudflare-workers-ai-system-one.js
+  h_b98c004121ae66 1-57
+packages/ai/dist/api/cloudflare-workers-ai-system-one.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/cloudflare-workers-ai-system-one.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/cloudflare-workers-ai-system-one.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/cloudflare-workers-ai-system-one.lazy.js
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/cloudflare-workers-ai-system-one.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/cloudflare.d.ts
+  h_b98c004121ae66 1-11
+packages/ai/dist/api/cloudflare.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/cloudflare.js
+  h_b98c004121ae66 1-11
+packages/ai/dist/api/cloudflare.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/constrained-sampling.d.ts
+  h_b98c004121ae66 1-38
+packages/ai/dist/api/constrained-sampling.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/constrained-sampling.js
+  h_b98c004121ae66 1-257
+packages/ai/dist/api/constrained-sampling.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/github-copilot-headers.d.ts
+  h_b98c004121ae66 1-8
+packages/ai/dist/api/github-copilot-headers.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/github-copilot-headers.js
+  h_b98c004121ae66 1-29
+packages/ai/dist/api/github-copilot-headers.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-generative-ai.d.ts
+  h_b98c004121ae66 1-13
+packages/ai/dist/api/google-generative-ai.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-generative-ai.js
+  h_b98c004121ae66 1-339
+packages/ai/dist/api/google-generative-ai.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-generative-ai.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/google-generative-ai.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-generative-ai.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/google-generative-ai.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-interactions-errors.d.ts
+  h_b98c004121ae66 1-24
+packages/ai/dist/api/google-interactions-errors.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-interactions-errors.js
+  h_b98c004121ae66 1-143
+packages/ai/dist/api/google-interactions-errors.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-interactions.d.ts
+  h_b98c004121ae66 1-18
+packages/ai/dist/api/google-interactions.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-interactions.js
+  h_b98c004121ae66 1-406
+packages/ai/dist/api/google-interactions.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-interactions.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/google-interactions.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-interactions.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/google-interactions.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-shared.d.ts
+  h_b98c004121ae66 1-98
+packages/ai/dist/api/google-shared.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-shared.js
+  h_b98c004121ae66 1-562
+packages/ai/dist/api/google-shared.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-vertex.d.ts
+  h_b98c004121ae66 1-15
+packages/ai/dist/api/google-vertex.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-vertex.js
+  h_b98c004121ae66 1-412
+packages/ai/dist/api/google-vertex.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-vertex.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/google-vertex.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/google-vertex.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/google-vertex.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/json-request.d.ts
+  h_b98c004121ae66 1-20
+packages/ai/dist/api/json-request.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/json-request.js
+  h_b98c004121ae66 1-119
+packages/ai/dist/api/json-request.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/lazy.d.ts
+  h_b98c004121ae66 1-24
+packages/ai/dist/api/lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/lazy.js
+  h_b98c004121ae66 1-91
+packages/ai/dist/api/lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/llama-cpp-classify.d.ts
+  h_b98c004121ae66 1-33
+packages/ai/dist/api/llama-cpp-classify.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/llama-cpp-classify.js
+  h_b98c004121ae66 1-368
+packages/ai/dist/api/llama-cpp-classify.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/llama-cpp-classify.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/llama-cpp-classify.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/llama-cpp-classify.lazy.js
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/llama-cpp-classify.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/mistral-conversations.d.ts
+  h_b98c004121ae66 1-25
+packages/ai/dist/api/mistral-conversations.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/mistral-conversations.js
+  h_b98c004121ae66 1-719
+packages/ai/dist/api/mistral-conversations.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/mistral-conversations.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/mistral-conversations.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/mistral-conversations.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/mistral-conversations.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-codex-responses.d.ts
+  h_b98c004121ae66 1-31
+packages/ai/dist/api/openai-codex-responses.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-codex-responses.js
+  h_b98c004121ae66 1-1323
+packages/ai/dist/api/openai-codex-responses.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-codex-responses.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openai-codex-responses.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-codex-responses.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openai-codex-responses.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-completions-reasoning.d.ts
+  h_b98c004121ae66 1-62
+packages/ai/dist/api/openai-completions-reasoning.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-completions-reasoning.js
+  h_b98c004121ae66 1-144
+packages/ai/dist/api/openai-completions-reasoning.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-completions.d.ts
+  h_b98c004121ae66 1-27
+packages/ai/dist/api/openai-completions.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-completions.js
+  h_b98c004121ae66 1-1318
+packages/ai/dist/api/openai-completions.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-completions.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openai-completions.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-completions.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openai-completions.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-decisions.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/openai-decisions.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-decisions.js
+  h_b98c004121ae66 1-162
+packages/ai/dist/api/openai-decisions.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-decisions.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openai-decisions.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-decisions.lazy.js
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/openai-decisions.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-prompt-cache.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openai-prompt-cache.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-prompt-cache.js
+  h_b98c004121ae66 1-10
+packages/ai/dist/api/openai-prompt-cache.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-responses-shared.d.ts
+  h_b98c004121ae66 1-63
+packages/ai/dist/api/openai-responses-shared.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-responses-shared.js
+  h_b98c004121ae66 1-824
+packages/ai/dist/api/openai-responses-shared.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-responses.d.ts
+  h_b98c004121ae66 1-14
+packages/ai/dist/api/openai-responses.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-responses.js
+  h_b98c004121ae66 1-331
+packages/ai/dist/api/openai-responses.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-responses.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openai-responses.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openai-responses.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openai-responses.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-chat-images.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/openrouter-chat-images.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-chat-images.js
+  h_b98c004121ae66 1-94
+packages/ai/dist/api/openrouter-chat-images.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-chat-images.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openrouter-chat-images.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-chat-images.lazy.js
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/openrouter-chat-images.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-images-shared.d.ts
+  h_b98c004121ae66 1-9
+packages/ai/dist/api/openrouter-images-shared.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-images-shared.js
+  h_b98c004121ae66 1-69
+packages/ai/dist/api/openrouter-images-shared.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-images.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/openrouter-images.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-images.js
+  h_b98c004121ae66 1-91
+packages/ai/dist/api/openrouter-images.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-images.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/openrouter-images.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/openrouter-images.lazy.js
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/openrouter-images.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-decision.d.ts
+  h_b98c004121ae66 1-22
+packages/ai/dist/api/pi-decision.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-decision.js
+  h_b98c004121ae66 1-120
+packages/ai/dist/api/pi-decision.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-decision.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/pi-decision.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-decision.lazy.js
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/pi-decision.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-image.d.ts
+  h_b98c004121ae66 1-25
+packages/ai/dist/api/pi-image.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-image.js
+  h_b98c004121ae66 1-82
+packages/ai/dist/api/pi-image.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-image.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/pi-image.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-image.lazy.js
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/pi-image.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-messages.d.ts
+  h_b98c004121ae66 1-101
+packages/ai/dist/api/pi-messages.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-messages.js
+  h_b98c004121ae66 1-312
+packages/ai/dist/api/pi-messages.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-messages.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/pi-messages.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/pi-messages.lazy.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/pi-messages.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/simple-options.d.ts
+  h_b98c004121ae66 1-17
+packages/ai/dist/api/simple-options.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/simple-options.js
+  h_b98c004121ae66 1-88
+packages/ai/dist/api/simple-options.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/strict-tool-limits.d.ts
+  h_b98c004121ae66 1-13
+packages/ai/dist/api/strict-tool-limits.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/strict-tool-limits.js
+  h_b98c004121ae66 1-50
+packages/ai/dist/api/strict-tool-limits.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/system-one-shared.d.ts
+  h_b98c004121ae66 1-49
+packages/ai/dist/api/system-one-shared.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/system-one-shared.js
+  h_b98c004121ae66 1-158
+packages/ai/dist/api/system-one-shared.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/transform-messages.d.ts
+  h_b98c004121ae66 1-23
+packages/ai/dist/api/transform-messages.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/transform-messages.js
+  h_b98c004121ae66 1-214
+packages/ai/dist/api/transform-messages.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/typesafe-system-one.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/typesafe-system-one.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/typesafe-system-one.js
+  h_b98c004121ae66 1-30
+packages/ai/dist/api/typesafe-system-one.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/typesafe-system-one.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/api/typesafe-system-one.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/api/typesafe-system-one.lazy.js
+  h_b98c004121ae66 1-4
+packages/ai/dist/api/typesafe-system-one.lazy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/context.d.ts
+  h_b98c004121ae66 1-7
+packages/ai/dist/auth/context.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/context.js
+  h_b98c004121ae66 1-42
+packages/ai/dist/auth/context.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/credential-store.d.ts
+  h_b98c004121ae66 1-17
+packages/ai/dist/auth/credential-store.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/credential-store.js
+  h_b98c004121ae66 1-51
+packages/ai/dist/auth/credential-store.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/helpers.d.ts
+  h_b98c004121ae66 1-23
+packages/ai/dist/auth/helpers.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/helpers.js
+  h_b98c004121ae66 1-54
+packages/ai/dist/auth/helpers.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/anthropic.d.ts
+  h_b98c004121ae66 1-9
+packages/ai/dist/auth/oauth/anthropic.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/anthropic.js
+  h_b98c004121ae66 1-257
+packages/ai/dist/auth/oauth/anthropic.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/callback-server.d.ts
+  h_b98c004121ae66 1-55
+packages/ai/dist/auth/oauth/callback-server.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/callback-server.js
+  h_b98c004121ae66 1-151
+packages/ai/dist/auth/oauth/callback-server.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/device-code.d.ts
+  h_b98c004121ae66 1-24
+packages/ai/dist/auth/oauth/device-code.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/device-code.js
+  h_b98c004121ae66 1-69
+packages/ai/dist/auth/oauth/device-code.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/github-copilot.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/auth/oauth/github-copilot.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/github-copilot.js
+  h_b98c004121ae66 1-389
+packages/ai/dist/auth/oauth/github-copilot.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/google-ai-ultra.d.ts
+  h_b98c004121ae66 1-21
+packages/ai/dist/auth/oauth/google-ai-ultra.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/google-ai-ultra.js
+  h_b98c004121ae66 1-247
+packages/ai/dist/auth/oauth/google-ai-ultra.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/kimi-coding.d.ts
+  h_b98c004121ae66 1-10
+packages/ai/dist/auth/oauth/kimi-coding.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/kimi-coding.js
+  h_b98c004121ae66 1-230
+packages/ai/dist/auth/oauth/kimi-coding.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/load.d.ts
+  h_b98c004121ae66 1-34
+packages/ai/dist/auth/oauth/load.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/load.js
+  h_b98c004121ae66 1-77
+packages/ai/dist/auth/oauth/load.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/meta.d.ts
+  h_b98c004121ae66 1-17
+packages/ai/dist/auth/oauth/meta.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/meta.js
+  h_b98c004121ae66 1-177
+packages/ai/dist/auth/oauth/meta.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/openai-chatgpt.d.ts
+  h_b98c004121ae66 1-9
+packages/ai/dist/auth/oauth/openai-chatgpt.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/openai-chatgpt.js
+  h_b98c004121ae66 1-262
+packages/ai/dist/auth/oauth/openai-chatgpt.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/openai-codex.d.ts
+  h_b98c004121ae66 1-9
+packages/ai/dist/auth/oauth/openai-codex.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/openai-codex.js
+  h_b98c004121ae66 1-346
+packages/ai/dist/auth/oauth/openai-codex.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/openrouter.d.ts
+  h_b98c004121ae66 1-15
+packages/ai/dist/auth/oauth/openrouter.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/openrouter.js
+  h_b98c004121ae66 1-158
+packages/ai/dist/auth/oauth/openrouter.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/pkce.d.ts
+  h_b98c004121ae66 1-13
+packages/ai/dist/auth/oauth/pkce.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/pkce.js
+  h_b98c004121ae66 1-31
+packages/ai/dist/auth/oauth/pkce.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/radius.d.ts
+  h_b98c004121ae66 1-17
+packages/ai/dist/auth/oauth/radius.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/radius.js
+  h_b98c004121ae66 1-259
+packages/ai/dist/auth/oauth/radius.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/trusted-url.d.ts
+  h_b98c004121ae66 1-7
+packages/ai/dist/auth/oauth/trusted-url.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/trusted-url.js
+  h_b98c004121ae66 1-12
+packages/ai/dist/auth/oauth/trusted-url.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/xai.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/auth/oauth/xai.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/oauth/xai.js
+  h_b98c004121ae66 1-190
+packages/ai/dist/auth/oauth/xai.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/resolve.d.ts
+  h_b98c004121ae66 1-36
+packages/ai/dist/auth/resolve.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/resolve.js
+  h_b98c004121ae66 1-140
+packages/ai/dist/auth/resolve.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/types.d.ts
+  h_b98c004121ae66 1-251
+packages/ai/dist/auth/types.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/auth/types.js
+  h_b98c004121ae66 1-2
+packages/ai/dist/auth/types.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/bedrock-provider.d.ts
+  h_b98c004121ae66 1-5
+packages/ai/dist/bedrock-provider.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/bedrock-provider.js
+  h_b98c004121ae66 1-6
+packages/ai/dist/bedrock-provider.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/bun-oauth.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/bun-oauth.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/bun-oauth.js
+  h_b98c004121ae66 1-27
+packages/ai/dist/bun-oauth.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/cache-warming.d.ts
+  h_b98c004121ae66 1-53
+packages/ai/dist/cache-warming.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/cache-warming.js
+  h_b98c004121ae66 1-82
+packages/ai/dist/cache-warming.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/cli.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/cli.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/cli.js
+  h_b98c004121ae66 1-119
+packages/ai/dist/cli.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/compat.d.ts
+  h_b98c004121ae66 1-68
+packages/ai/dist/compat.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/compat.js
+  h_b98c004121ae66 1-205
+packages/ai/dist/compat.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/compat/extension-oauth-types.d.ts
+  h_b98c004121ae66 1-43
+packages/ai/dist/compat/extension-oauth-types.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/compat/extension-oauth-types.js
+  h_b98c004121ae66 1-2
+packages/ai/dist/compat/extension-oauth-types.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/env-api-keys.d.ts
+  h_b98c004121ae66 1-26
+packages/ai/dist/env-api-keys.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/env-api-keys.js
+  h_b98c004121ae66 1-165
+packages/ai/dist/env-api-keys.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/image-models.d.ts
+  h_b98c004121ae66 1-21
+packages/ai/dist/image-models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/image-models.js
+  h_b98c004121ae66 1-24
+packages/ai/dist/image-models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/images-api-registry.d.ts
+  h_b98c004121ae66 1-14
+packages/ai/dist/images-api-registry.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/images-api-registry.js
+  h_b98c004121ae66 1-22
+packages/ai/dist/images-api-registry.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/images.d.ts
+  h_b98c004121ae66 1-9
+packages/ai/dist/images.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/images.js
+  h_b98c004121ae66 1-19
+packages/ai/dist/images.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/index.d.ts
+  h_b98c004121ae66 1-40
+packages/ai/dist/index.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/index.js
+  h_b98c004121ae66 1-25
+packages/ai/dist/index.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/lazy-bedrock-provider.d.ts
+  h_b98c004121ae66 1-10
+packages/ai/dist/lazy-bedrock-provider.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/lazy-bedrock-provider.js
+  h_b98c004121ae66 1-13
+packages/ai/dist/lazy-bedrock-provider.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/lazy-oauth.d.ts
+  h_b98c004121ae66 1-10
+packages/ai/dist/lazy-oauth.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/lazy-oauth.js
+  h_b98c004121ae66 1-24
+packages/ai/dist/lazy-oauth.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/legacy-api-aliases.d.ts
+  h_b98c004121ae66 1-42
+packages/ai/dist/legacy-api-aliases.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/legacy-api-aliases.js
+  h_b98c004121ae66 1-49
+packages/ai/dist/legacy-api-aliases.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/model-catalog.d.ts
+  h_b98c004121ae66 1-33
+packages/ai/dist/model-catalog.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/model-catalog.js
+  h_b98c004121ae66 1-16
+packages/ai/dist/model-catalog.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/models-store.d.ts
+  h_b98c004121ae66 1-30
+packages/ai/dist/models-store.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/models-store.js
+  h_b98c004121ae66 1-17
+packages/ai/dist/models-store.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/models.d.ts
+  h_b98c004121ae66 1-285
+packages/ai/dist/models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/models.generated.d.ts
+  h_b98c004121ae66 1-183
+packages/ai/dist/models.generated.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/models.generated.js
+  h_b98c004121ae66 1-185
+packages/ai/dist/models.generated.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/models.js
+  h_b98c004121ae66 1-757
+packages/ai/dist/models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/oauth.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/oauth.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/oauth.js
+  h_b98c004121ae66 1-2
+packages/ai/dist/oauth.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/all.d.ts
+  h_b98c004121ae66 1-38
+packages/ai/dist/providers/all.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/all.js
+  h_b98c004121ae66 1-143
+packages/ai/dist/providers/all.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/amazon-bedrock.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/amazon-bedrock.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/amazon-bedrock.js
+  h_b98c004121ae66 1-93
+packages/ai/dist/providers/amazon-bedrock.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/amazon-bedrock.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/amazon-bedrock.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/amazon-bedrock.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/amazon-bedrock.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/ant-ling.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/ant-ling.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/ant-ling.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/ant-ling.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/ant-ling.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/ant-ling.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/ant-ling.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/ant-ling.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/anthropic.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/anthropic.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/anthropic.js
+  h_b98c004121ae66 1-78
+packages/ai/dist/providers/anthropic.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/anthropic.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/anthropic.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/anthropic.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/anthropic.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/azure.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/azure.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/azure.js
+  h_b98c004121ae66 1-46
+packages/ai/dist/providers/azure.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/azure.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/azure.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/azure.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/azure.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/baseten.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/baseten.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/baseten.js
+  h_b98c004121ae66 1-18
+packages/ai/dist/providers/baseten.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/baseten.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/baseten.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/baseten.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/baseten.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cerebras.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/cerebras.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cerebras.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/cerebras.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cerebras.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/cerebras.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cerebras.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/cerebras.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-ai-gateway.d.ts
+  h_b98c004121ae66 1-5
+packages/ai/dist/providers/cloudflare-ai-gateway.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-ai-gateway.js
+  h_b98c004121ae66 1-25
+packages/ai/dist/providers/cloudflare-ai-gateway.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-ai-gateway.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/cloudflare-ai-gateway.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-ai-gateway.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/cloudflare-ai-gateway.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-auth.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/providers/cloudflare-auth.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-auth.js
+  h_b98c004121ae66 1-86
+packages/ai/dist/providers/cloudflare-auth.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-stream.d.ts
+  h_b98c004121ae66 1-12
+packages/ai/dist/providers/cloudflare-stream.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-stream.js
+  h_b98c004121ae66 1-27
+packages/ai/dist/providers/cloudflare-stream.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-workers-ai.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/cloudflare-workers-ai.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-workers-ai.js
+  h_b98c004121ae66 1-22
+packages/ai/dist/providers/cloudflare-workers-ai.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-workers-ai.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/cloudflare-workers-ai.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/cloudflare-workers-ai.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/cloudflare-workers-ai.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/compat-schema.d.ts
+  h_b98c004121ae66 1-518
+packages/ai/dist/providers/compat-schema.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/compat-schema.js
+  h_b98c004121ae66 1-471
+packages/ai/dist/providers/compat-schema.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/.manifest.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/amazon-bedrock.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/ant-ling.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/anthropic.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/azure.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/baseten.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/cerebras.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/cloudflare-ai-gateway.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/cloudflare-workers-ai.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/deepseek.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/fireworks.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/github-copilot.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/google-ai-ultra.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/google-vertex.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/google.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/groq.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/huggingface.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/kimi-coding.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/meta.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/minimax-cn.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/minimax.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/mistral.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/moonshotai-cn.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/moonshotai.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/nvidia.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/openai-codex.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/openai.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/opencode-go.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/opencode.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/openrouter.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/qwen-token-plan-cn.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/qwen-token-plan-individual-cn.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/qwen-token-plan-individual.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/qwen-token-plan.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/radius.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/together.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/typesafe.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/vercel-ai-gateway.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/xai.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/xiaomi-token-plan-ams.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/xiaomi-token-plan-cn.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/xiaomi-token-plan-sgp.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/xiaomi.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/zai-coding-cn.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/data/zai.json
+  h_b98c004121ae66 1
+packages/ai/dist/providers/deepseek.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/deepseek.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/deepseek.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/deepseek.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/deepseek.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/deepseek.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/deepseek.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/deepseek.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/faux.d.ts
+  h_b98c004121ae66 1-105
+packages/ai/dist/providers/faux.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/faux.js
+  h_b98c004121ae66 1-513
+packages/ai/dist/providers/faux.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/fireworks.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/fireworks.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/fireworks.js
+  h_b98c004121ae66 1-19
+packages/ai/dist/providers/fireworks.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/fireworks.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/fireworks.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/fireworks.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/fireworks.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/github-copilot.d.ts
+  h_b98c004121ae66 1-5
+packages/ai/dist/providers/github-copilot.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/github-copilot.js
+  h_b98c004121ae66 1-67
+packages/ai/dist/providers/github-copilot.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/github-copilot.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/github-copilot.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/github-copilot.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/github-copilot.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google-ai-ultra.d.ts
+  h_b98c004121ae66 1-9
+packages/ai/dist/providers/google-ai-ultra.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google-ai-ultra.js
+  h_b98c004121ae66 1-28
+packages/ai/dist/providers/google-ai-ultra.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google-ai-ultra.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/google-ai-ultra.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google-ai-ultra.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/google-ai-ultra.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google-vertex.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/google-vertex.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google-vertex.js
+  h_b98c004121ae66 1-94
+packages/ai/dist/providers/google-vertex.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google-vertex.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/google-vertex.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google-vertex.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/google-vertex.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/google.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/google.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/google.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/google.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/google.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/groq.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/groq.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/groq.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/groq.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/groq.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/groq.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/groq.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/groq.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/huggingface.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/huggingface.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/huggingface.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/huggingface.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/huggingface.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/huggingface.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/huggingface.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/huggingface.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/images/register-builtins.d.ts
+  h_b98c004121ae66 1-5
+packages/ai/dist/providers/images/register-builtins.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/images/register-builtins.js
+  h_b98c004121ae66 1-52
+packages/ai/dist/providers/images/register-builtins.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/kimi-coding.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/kimi-coding.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/kimi-coding.js
+  h_b98c004121ae66 1-24
+packages/ai/dist/providers/kimi-coding.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/kimi-coding.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/kimi-coding.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/kimi-coding.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/kimi-coding.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/meta.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/meta.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/meta.js
+  h_b98c004121ae66 1-24
+packages/ai/dist/providers/meta.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/meta.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/meta.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/meta.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/meta.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/minimax-cn.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/minimax-cn.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/minimax-cn.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/minimax-cn.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/minimax-cn.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/minimax-cn.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/minimax-cn.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/minimax-cn.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/minimax.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/minimax.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/minimax.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/minimax.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/minimax.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/minimax.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/minimax.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/minimax.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/mistral.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/mistral.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/mistral.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/mistral.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/mistral.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/mistral.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/mistral.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/mistral.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/model-schema.d.ts
+  h_b98c004121ae66 1-92
+packages/ai/dist/providers/model-schema.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/model-schema.js
+  h_b98c004121ae66 1-71
+packages/ai/dist/providers/model-schema.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/moonshotai-cn.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/moonshotai-cn.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/moonshotai-cn.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/moonshotai-cn.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/moonshotai-cn.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/moonshotai-cn.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/moonshotai-cn.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/moonshotai-cn.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/moonshotai.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/moonshotai.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/moonshotai.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/moonshotai.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/moonshotai.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/moonshotai.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/moonshotai.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/moonshotai.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/nvidia.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/nvidia.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/nvidia.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/nvidia.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/nvidia.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/nvidia.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/nvidia.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/nvidia.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openai-codex.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/openai-codex.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openai-codex.js
+  h_b98c004121ae66 1-22
+packages/ai/dist/providers/openai-codex.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openai-codex.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/openai-codex.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openai-codex.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/openai-codex.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openai.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/openai.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openai.js
+  h_b98c004121ae66 1-33
+packages/ai/dist/providers/openai.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openai.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/openai.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openai.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/openai.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode-go.d.ts
+  h_b98c004121ae66 1-5
+packages/ai/dist/providers/opencode-go.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode-go.js
+  h_b98c004121ae66 1-26
+packages/ai/dist/providers/opencode-go.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode-go.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/opencode-go.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode-go.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/opencode-go.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode-headers.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/providers/opencode-headers.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode-headers.js
+  h_b98c004121ae66 1-22
+packages/ai/dist/providers/opencode-headers.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode.d.ts
+  h_b98c004121ae66 1-5
+packages/ai/dist/providers/opencode.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode.js
+  h_b98c004121ae66 1-26
+packages/ai/dist/providers/opencode.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/opencode.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/opencode.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/opencode.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openrouter-api.d.ts
+  h_b98c004121ae66 1-47
+packages/ai/dist/providers/openrouter-api.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openrouter-api.js
+  h_b98c004121ae66 1-51
+packages/ai/dist/providers/openrouter-api.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openrouter.d.ts
+  h_b98c004121ae66 1-13
+packages/ai/dist/providers/openrouter.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openrouter.js
+  h_b98c004121ae66 1-91
+packages/ai/dist/providers/openrouter.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openrouter.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/openrouter.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/openrouter.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/openrouter.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-cn.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/qwen-token-plan-cn.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-cn.js
+  h_b98c004121ae66 1-20
+packages/ai/dist/providers/qwen-token-plan-cn.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-cn.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/qwen-token-plan-cn.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-cn.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/qwen-token-plan-cn.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-individual-cn.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/qwen-token-plan-individual-cn.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-individual-cn.js
+  h_b98c004121ae66 1-20
+packages/ai/dist/providers/qwen-token-plan-individual-cn.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-individual-cn.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/qwen-token-plan-individual-cn.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-individual-cn.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/qwen-token-plan-individual-cn.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-individual.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/qwen-token-plan-individual.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-individual.js
+  h_b98c004121ae66 1-20
+packages/ai/dist/providers/qwen-token-plan-individual.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-individual.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/qwen-token-plan-individual.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan-individual.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/qwen-token-plan-individual.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/qwen-token-plan.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan.js
+  h_b98c004121ae66 1-20
+packages/ai/dist/providers/qwen-token-plan.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/qwen-token-plan.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/qwen-token-plan.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/qwen-token-plan.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/radius-config.d.ts
+  h_b98c004121ae66 1-45
+packages/ai/dist/providers/radius-config.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/radius-config.js
+  h_b98c004121ae66 1-121
+packages/ai/dist/providers/radius-config.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/radius.d.ts
+  h_b98c004121ae66 1-9
+packages/ai/dist/providers/radius.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/radius.js
+  h_b98c004121ae66 1-83
+packages/ai/dist/providers/radius.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/radius.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/radius.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/radius.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/radius.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/schema-builders.d.ts
+  h_b98c004121ae66 1-10
+packages/ai/dist/providers/schema-builders.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/schema-builders.js
+  h_b98c004121ae66 1-18
+packages/ai/dist/providers/schema-builders.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/together.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/together.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/together.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/together.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/together.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/together.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/together.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/together.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/typesafe.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/typesafe.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/typesafe.js
+  h_b98c004121ae66 1-18
+packages/ai/dist/providers/typesafe.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/typesafe.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/typesafe.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/typesafe.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/typesafe.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/vercel-ai-gateway.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/vercel-ai-gateway.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/vercel-ai-gateway.js
+  h_b98c004121ae66 1-18
+packages/ai/dist/providers/vercel-ai-gateway.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/vercel-ai-gateway.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/vercel-ai-gateway.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/vercel-ai-gateway.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/vercel-ai-gateway.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xai.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/xai.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xai.js
+  h_b98c004121ae66 1-24
+packages/ai/dist/providers/xai.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xai.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/xai.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xai.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/xai.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-ams.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/xiaomi-token-plan-ams.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-ams.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/xiaomi-token-plan-ams.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-ams.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/xiaomi-token-plan-ams.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-ams.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/xiaomi-token-plan-ams.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-cn.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/xiaomi-token-plan-cn.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-cn.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/xiaomi-token-plan-cn.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-cn.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/xiaomi-token-plan-cn.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-cn.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/xiaomi-token-plan-cn.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-sgp.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/xiaomi-token-plan-sgp.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-sgp.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/xiaomi-token-plan-sgp.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-sgp.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/xiaomi-token-plan-sgp.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi-token-plan-sgp.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/xiaomi-token-plan-sgp.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/xiaomi.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/xiaomi.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/xiaomi.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/xiaomi.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/xiaomi.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/zai-coding-cn.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/zai-coding-cn.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/zai-coding-cn.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/zai-coding-cn.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/zai-coding-cn.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/zai-coding-cn.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/zai-coding-cn.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/zai-coding-cn.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/zai.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/providers/zai.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/zai.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/providers/zai.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/zai.models.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/providers/zai.models.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/providers/zai.models.js
+  h_b98c004121ae66 1-8
+packages/ai/dist/providers/zai.models.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/session-resources.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/session-resources.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/session-resources.js
+  h_b98c004121ae66 1-22
+packages/ai/dist/session-resources.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/telemetry.d.ts
+  h_b98c004121ae66 1-288
+packages/ai/dist/telemetry.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/telemetry.js
+  h_b98c004121ae66 1-192
+packages/ai/dist/telemetry.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/types.d.ts
+  h_b98c004121ae66 1-739
+packages/ai/dist/types.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/types.js
+  h_b98c004121ae66 1-2
+packages/ai/dist/types.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/abort-signals.d.ts
+  h_b98c004121ae66 1-6
+packages/ai/dist/utils/abort-signals.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/abort-signals.js
+  h_b98c004121ae66 1-34
+packages/ai/dist/utils/abort-signals.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/abort.d.ts
+  h_b98c004121ae66 1-8
+packages/ai/dist/utils/abort.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/abort.js
+  h_b98c004121ae66 1-49
+packages/ai/dist/utils/abort.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/diagnostics.d.ts
+  h_b98c004121ae66 1-20
+packages/ai/dist/utils/diagnostics.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/diagnostics.js
+  h_b98c004121ae66 1-25
+packages/ai/dist/utils/diagnostics.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/error-body.d.ts
+  h_b98c004121ae66 1-33
+packages/ai/dist/utils/error-body.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/error-body.js
+  h_b98c004121ae66 1-161
+packages/ai/dist/utils/error-body.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/estimate.d.ts
+  h_b98c004121ae66 1-17
+packages/ai/dist/utils/estimate.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/estimate.js
+  h_b98c004121ae66 1-95
+packages/ai/dist/utils/estimate.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/event-stream.d.ts
+  h_b98c004121ae66 1-30
+packages/ai/dist/utils/event-stream.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/event-stream.js
+  h_b98c004121ae66 1-124
+packages/ai/dist/utils/event-stream.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/hash.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/utils/hash.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/hash.js
+  h_b98c004121ae66 1-14
+packages/ai/dist/utils/hash.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/headers.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/utils/headers.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/headers.js
+  h_b98c004121ae66 1-20
+packages/ai/dist/utils/headers.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/hosted-search.d.ts
+  h_b98c004121ae66 1-10
+packages/ai/dist/utils/hosted-search.js
+  h_b98c004121ae66 1-97
+packages/ai/dist/utils/identity.d.ts
+  h_b98c004121ae66 1-65
+packages/ai/dist/utils/identity.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/identity.js
+  h_b98c004121ae66 1-141
+packages/ai/dist/utils/identity.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/json-parse.d.ts
+  h_b98c004121ae66 1-26
+packages/ai/dist/utils/json-parse.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/json-parse.js
+  h_b98c004121ae66 1-138
+packages/ai/dist/utils/json-parse.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/local-request-error.d.ts
+  h_b98c004121ae66 1-15
+packages/ai/dist/utils/local-request-error.js
+  h_b98c004121ae66 1-38
+packages/ai/dist/utils/local-request-stream.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/utils/local-request-stream.js
+  h_b98c004121ae66 1-24
+packages/ai/dist/utils/model-operations.d.ts
+  h_b98c004121ae66 1-13
+packages/ai/dist/utils/model-operations.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/model-operations.js
+  h_b98c004121ae66 1-53
+packages/ai/dist/utils/model-operations.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/models-error.d.ts
+  h_b98c004121ae66 1-8
+packages/ai/dist/utils/models-error.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/models-error.js
+  h_b98c004121ae66 1-19
+packages/ai/dist/utils/models-error.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/node-http-proxy.d.ts
+  h_b98c004121ae66 1-4
+packages/ai/dist/utils/node-http-proxy.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/node-http-proxy.js
+  h_b98c004121ae66 1-133
+packages/ai/dist/utils/node-http-proxy.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/oauth-page.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/utils/oauth-page.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/oauth-page.js
+  h_b98c004121ae66 1-105
+packages/ai/dist/utils/oauth-page.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/openrouter-cost.d.ts
+  h_b98c004121ae66 1-25
+packages/ai/dist/utils/openrouter-cost.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/openrouter-cost.js
+  h_b98c004121ae66 1-35
+packages/ai/dist/utils/openrouter-cost.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/openrouter-finish-reason.d.ts
+  h_b98c004121ae66 1-22
+packages/ai/dist/utils/openrouter-finish-reason.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/openrouter-finish-reason.js
+  h_b98c004121ae66 1-41
+packages/ai/dist/utils/openrouter-finish-reason.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/overflow.d.ts
+  h_b98c004121ae66 1-71
+packages/ai/dist/utils/overflow.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/overflow.js
+  h_b98c004121ae66 1-189
+packages/ai/dist/utils/overflow.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/provider-env.d.ts
+  h_b98c004121ae66 1-7
+packages/ai/dist/utils/provider-env.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/provider-env.js
+  h_b98c004121ae66 1-44
+packages/ai/dist/utils/provider-env.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/provider-retry.d.ts
+  h_b98c004121ae66 1-24
+packages/ai/dist/utils/provider-retry.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/provider-retry.js
+  h_b98c004121ae66 1-102
+packages/ai/dist/utils/provider-retry.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/retry.d.ts
+  h_b98c004121ae66 1-58
+packages/ai/dist/utils/retry.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/retry.js
+  h_b98c004121ae66 1-275
+packages/ai/dist/utils/retry.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/sanitize-unicode.d.ts
+  h_b98c004121ae66 1-22
+packages/ai/dist/utils/sanitize-unicode.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/sanitize-unicode.js
+  h_b98c004121ae66 1-26
+packages/ai/dist/utils/sanitize-unicode.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/sleep.d.ts
+  h_b98c004121ae66 1-2
+packages/ai/dist/utils/sleep.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/sleep.js
+  h_b98c004121ae66 1-15
+packages/ai/dist/utils/sleep.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/sse.d.ts
+  h_b98c004121ae66 1-29
+packages/ai/dist/utils/sse.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/sse.js
+  h_b98c004121ae66 1-85
+packages/ai/dist/utils/sse.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/streaming-json.d.ts
+  h_b98c004121ae66 1-84
+packages/ai/dist/utils/streaming-json.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/streaming-json.js
+  h_b98c004121ae66 1-513
+packages/ai/dist/utils/streaming-json.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/string-enum.d.ts
+  h_b98c004121ae66 1-17
+packages/ai/dist/utils/string-enum.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/string-enum.js
+  h_b98c004121ae66 1-20
+packages/ai/dist/utils/string-enum.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/text.d.ts
+  h_b98c004121ae66 1-21
+packages/ai/dist/utils/text.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/text.js
+  h_b98c004121ae66 1-45
+packages/ai/dist/utils/text.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/transcript.d.ts
+  h_b98c004121ae66 1-101
+packages/ai/dist/utils/transcript.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/transcript.js
+  h_b98c004121ae66 1-218
+packages/ai/dist/utils/transcript.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/uuid.d.ts
+  h_b98c004121ae66 1-3
+packages/ai/dist/utils/uuid.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/uuid.js
+  h_b98c004121ae66 1-42
+packages/ai/dist/utils/uuid.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/validation.d.ts
+  h_b98c004121ae66 1-20
+packages/ai/dist/utils/validation.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/validation.js
+  h_b98c004121ae66 1-62
+packages/ai/dist/utils/validation.js.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/version.d.ts
+  h_b98c004121ae66 1-2
+packages/ai/dist/utils/version.d.ts.map
+  h_b98c004121ae66 1
+packages/ai/dist/utils/version.js
+  h_b98c004121ae66 1-3
+packages/ai/dist/utils/version.js.map
+  h_b98c004121ae66 1
+packages/ai/package.json
+  h_b98c004121ae66 1-120
+packages/coding-agent/CHANGELOG.md
+  h_b98c004121ae66 1-6921
+packages/coding-agent/README.md
+  h_b98c004121ae66 1-99
+packages/coding-agent/dist/bun/cli.d.ts
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/bun/cli.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/bun/cli.js
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/bun/cli.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/bun/restore-sandbox-env.d.ts
+  h_b98c004121ae66 1-17
+packages/coding-agent/dist/bun/restore-sandbox-env.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/bun/restore-sandbox-env.js
+  h_b98c004121ae66 1-36
+packages/coding-agent/dist/bun/restore-sandbox-env.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/bun/runtime-setup.d.ts
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bun/runtime-setup.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/bun/runtime-setup.js
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/bun/runtime-setup.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/bun/sandbox-env-setup.d.ts
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bun/sandbox-env-setup.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/bun/sandbox-env-setup.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/bun/sandbox-env-setup.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/bundle/chunks/anthropic-messages-PQS772LM.js
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/bundle/chunks/anthropic.js
+  h_b98c004121ae66 1-75
+packages/coding-agent/dist/bundle/chunks/azure-openai-responses-KOILS27N.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/bedrock-converse-stream.js
+  h_b98c004121ae66 1-89
+packages/coding-agent/dist/bundle/chunks/chunk-27AUG2RT.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-2BKJ4UF2.js
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/bundle/chunks/chunk-2FG2KIGF.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/bundle/chunks/chunk-5AGIVGSV.js
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/bundle/chunks/chunk-5I3ZKBC3.js
+  h_b98c004121ae66 1-20
+packages/coding-agent/dist/bundle/chunks/chunk-6QGV3IWD.js
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/bundle/chunks/chunk-6RC3ZVZ7.js
+  h_b98c004121ae66 1-1246
+packages/coding-agent/dist/bundle/chunks/chunk-7CBJINYJ.js
+  h_b98c004121ae66 1-20
+packages/coding-agent/dist/bundle/chunks/chunk-7DDKXS2Q.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-7ZC4UXSL.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-EANOEWGP.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-EKE4WX2U.js
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/bundle/chunks/chunk-F4XIEIKJ.js
+  h_b98c004121ae66 1-82
+packages/coding-agent/dist/bundle/chunks/chunk-FFMDRXC4.js
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/bundle/chunks/chunk-GA3NWQ57.js
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/bundle/chunks/chunk-GIJTGDP4.js
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/bundle/chunks/chunk-IEBK4HQA.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-INODY4DR.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-IWFDX2ZF.js
+  h_b98c004121ae66 1-30
+packages/coding-agent/dist/bundle/chunks/chunk-JXWJOIH4.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-L2ZPNLYD.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-L6EYYEJG.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-LPXNMA2W.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-LVVZS2NO.js
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/bundle/chunks/chunk-LWG2CUTI.js
+  h_b98c004121ae66 1-31
+packages/coding-agent/dist/bundle/chunks/chunk-M3WJPGV7.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-MC375EL6.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-MNJXAGWL.js
+  h_b98c004121ae66 1-44
+packages/coding-agent/dist/bundle/chunks/chunk-OH4K2LCD.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-OVXT2WQH.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-P7FPUEYA.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-PGXDEOVV.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-PJACZCIR.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-PRRNXB7S.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-QQNTBSPN.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-RDZVAGPR.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-RUZUXP7Z.js
+  h_b98c004121ae66 1-132
+packages/coding-agent/dist/bundle/chunks/chunk-SQHG4PHO.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-TMTOQ7H7.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-UTB4DTYQ.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-WHLWHMLX.js
+  h_b98c004121ae66 1-14
+packages/coding-agent/dist/bundle/chunks/chunk-XW6HSV3G.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-Y4XVD64J.js
+  h_b98c004121ae66 1-55
+packages/coding-agent/dist/bundle/chunks/chunk-ZF3FVCKG.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/chunk-ZG74NES2.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/cli-G43FVFQF.js
+  h_b98c004121ae66 1-53
+packages/coding-agent/dist/bundle/chunks/cloudflare-workers-ai-system-one-5URJLME7.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/codemode-worker.js
+  h_b98c004121ae66 1-530
+packages/coding-agent/dist/bundle/chunks/easter-egg-3d-VXQGPLAS.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/execute-B6ZBIREI.js
+  h_b98c004121ae66 1-557
+packages/coding-agent/dist/bundle/chunks/github-copilot.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/google-ai-ultra.js
+  h_b98c004121ae66 1-75
+packages/coding-agent/dist/bundle/chunks/google-generative-ai-ADD7QQGS.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/google-interactions-MXM6TGKL.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/bundle/chunks/google-vertex-7C6FDG3O.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/https-proxy-agent-LVOO5TPL.js
+  h_b98c004121ae66 1-13
+packages/coding-agent/dist/bundle/chunks/image-resize-worker.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/jiti-loader-GL4HJFAD.js
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/bundle/chunks/jiti-static-loader-2RCDI6B4.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/kimi-coding.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/lib-4AVRLBHM.js
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/bundle/chunks/llama-cpp-classify-ZS3EVLFR.js
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/bundle/chunks/meta.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/mistral-conversations-QKXWUAWR.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/bundle/chunks/multipart-parser-FMGQ7342.js
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/bundle/chunks/node-AUOGOBCN.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/node-KCMANYC2.js
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/bundle/chunks/openai-chatgpt.js
+  h_b98c004121ae66 1-75
+packages/coding-agent/dist/bundle/chunks/openai-codex-responses-S5C3EIFO.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/openai-codex.js
+  h_b98c004121ae66 1-75
+packages/coding-agent/dist/bundle/chunks/openai-completions-CPU6U7AT.js
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/bundle/chunks/openai-decisions-UQLOZAQM.js
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/bundle/chunks/openai-responses-HJKLZOMZ.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/bundle/chunks/openrouter-chat-images-UAOINSCI.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/openrouter-images-MYBKVYTH.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/bundle/chunks/openrouter.js
+  h_b98c004121ae66 1-75
+packages/coding-agent/dist/bundle/chunks/pi-decision-2TAPQBRM.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/pi-image-HCVW3DEG.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/pi-messages-6WBJZKDI.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/radius.js
+  h_b98c004121ae66 1-75
+packages/coding-agent/dist/bundle/chunks/runtime-25K2LUQZ.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/src-QKGKDFSU.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/bundle/chunks/typesafe-system-one-NDXI57S2.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/virtual-modules-VJQ54NTW.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/chunks/xai.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/cli-runtime.js
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/bundle/cli.js
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/bundle/index.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/bundle/rpc-entry.js
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/cli.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/cli.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli.js
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/cli.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/agent-dir-arg.d.ts
+  h_b98c004121ae66 1-20
+packages/coding-agent/dist/cli/agent-dir-arg.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/agent-dir-arg.js
+  h_b98c004121ae66 1-38
+packages/coding-agent/dist/cli/agent-dir-arg.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/args.d.ts
+  h_b98c004121ae66 1-68
+packages/coding-agent/dist/cli/args.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/args.js
+  h_b98c004121ae66 1-518
+packages/coding-agent/dist/cli/args.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-check.d.ts
+  h_b98c004121ae66 1-19
+packages/coding-agent/dist/cli/auth-check.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-check.js
+  h_b98c004121ae66 1-50
+packages/coding-agent/dist/cli/auth-check.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-command.d.ts
+  h_b98c004121ae66 1-24
+packages/coding-agent/dist/cli/auth-command.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-command.js
+  h_b98c004121ae66 1-127
+packages/coding-agent/dist/cli/auth-command.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-login.d.ts
+  h_b98c004121ae66 1-15
+packages/coding-agent/dist/cli/auth-login.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-login.js
+  h_b98c004121ae66 1-233
+packages/coding-agent/dist/cli/auth-login.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-logout.d.ts
+  h_b98c004121ae66 1-14
+packages/coding-agent/dist/cli/auth-logout.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-logout.js
+  h_b98c004121ae66 1-57
+packages/coding-agent/dist/cli/auth-logout.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-terminal.d.ts
+  h_b98c004121ae66 1-17
+packages/coding-agent/dist/cli/auth-terminal.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/auth-terminal.js
+  h_b98c004121ae66 1-63
+packages/coding-agent/dist/cli/auth-terminal.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/config-selector.d.ts
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/cli/config-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/config-selector.js
+  h_b98c004121ae66 1-37
+packages/coding-agent/dist/cli/config-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/credential-print.d.ts
+  h_b98c004121ae66 1-13
+packages/coding-agent/dist/cli/credential-print.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/credential-print.js
+  h_b98c004121ae66 1-76
+packages/coding-agent/dist/cli/credential-print.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/file-processor.d.ts
+  h_b98c004121ae66 1-15
+packages/coding-agent/dist/cli/file-processor.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/file-processor.js
+  h_b98c004121ae66 1-71
+packages/coding-agent/dist/cli/file-processor.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/initial-message.d.ts
+  h_b98c004121ae66 1-18
+packages/coding-agent/dist/cli/initial-message.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/initial-message.js
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/cli/initial-message.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/list-models.d.ts
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/cli/list-models.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/list-models.js
+  h_b98c004121ae66 1-88
+packages/coding-agent/dist/cli/list-models.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/project-trust.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/cli/project-trust.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/project-trust.js
+  h_b98c004121ae66 1-48
+packages/coding-agent/dist/cli/project-trust.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/session-picker.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/cli/session-picker.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/session-picker.js
+  h_b98c004121ae66 1-39
+packages/coding-agent/dist/cli/session-picker.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/setup.d.ts
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/cli/setup.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/setup.js
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/cli/setup.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/startup-ui.d.ts
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/cli/startup-ui.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/cli/startup-ui.js
+  h_b98c004121ae66 1-191
+packages/coding-agent/dist/cli/startup-ui.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/config.d.ts
+  h_b98c004121ae66 1-141
+packages/coding-agent/dist/config.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/config.js
+  h_b98c004121ae66 1-567
+packages/coding-agent/dist/config.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/agent-session-runtime.d.ts
+  h_b98c004121ae66 1-135
+packages/coding-agent/dist/core/agent-session-runtime.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/agent-session-runtime.js
+  h_b98c004121ae66 1-352
+packages/coding-agent/dist/core/agent-session-runtime.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/agent-session-services.d.ts
+  h_b98c004121ae66 1-86
+packages/coding-agent/dist/core/agent-session-services.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/agent-session-services.js
+  h_b98c004121ae66 1-153
+packages/coding-agent/dist/core/agent-session-services.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/agent-session.d.ts
+  h_b98c004121ae66 1-981
+packages/coding-agent/dist/core/agent-session.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/agent-session.js
+  h_b98c004121ae66 1-3784
+packages/coding-agent/dist/core/agent-session.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/auth-guidance.d.ts
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/core/auth-guidance.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/auth-guidance.js
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/core/auth-guidance.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/auth-storage.d.ts
+  h_b98c004121ae66 1-72
+packages/coding-agent/dist/core/auth-storage.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/auth-storage.js
+  h_b98c004121ae66 1-440
+packages/coding-agent/dist/core/auth-storage.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/bash-executor.d.ts
+  h_b98c004121ae66 1-34
+packages/coding-agent/dist/core/bash-executor.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/bash-executor.js
+  h_b98c004121ae66 1-114
+packages/coding-agent/dist/core/bash-executor.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/bug-report-upload.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/core/bug-report-upload.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/bug-report-upload.js
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/core/bug-report-upload.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/bug-report.d.ts
+  h_b98c004121ae66 1-184
+packages/coding-agent/dist/core/bug-report.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/bug-report.js
+  h_b98c004121ae66 1-292
+packages/coding-agent/dist/core/bug-report.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/cache-stats.d.ts
+  h_b98c004121ae66 1-49
+packages/coding-agent/dist/core/cache-stats.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/cache-stats.js
+  h_b98c004121ae66 1-112
+packages/coding-agent/dist/core/cache-stats.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/cache-warmer.d.ts
+  h_b98c004121ae66 1-70
+packages/coding-agent/dist/core/cache-warmer.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/cache-warmer.js
+  h_b98c004121ae66 1-278
+packages/coding-agent/dist/core/cache-warmer.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/client-identity.d.ts
+  h_b98c004121ae66 1-15
+packages/coding-agent/dist/core/client-identity.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/client-identity.js
+  h_b98c004121ae66 1-24
+packages/coding-agent/dist/core/client-identity.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/compaction/branch-summarization.d.ts
+  h_b98c004121ae66 1-100
+packages/coding-agent/dist/core/compaction/branch-summarization.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/compaction/branch-summarization.js
+  h_b98c004121ae66 1-263
+packages/coding-agent/dist/core/compaction/branch-summarization.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/compaction/compaction.d.ts
+  h_b98c004121ae66 1-145
+packages/coding-agent/dist/core/compaction/compaction.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/compaction/compaction.js
+  h_b98c004121ae66 1-752
+packages/coding-agent/dist/core/compaction/compaction.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/compaction/index.d.ts
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/core/compaction/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/compaction/index.js
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/core/compaction/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/compaction/utils.d.ts
+  h_b98c004121ae66 1-45
+packages/coding-agent/dist/core/compaction/utils.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/compaction/utils.js
+  h_b98c004121ae66 1-149
+packages/coding-agent/dist/core/compaction/utils.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/crash-log.d.ts
+  h_b98c004121ae66 1-28
+packages/coding-agent/dist/core/crash-log.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/crash-log.js
+  h_b98c004121ae66 1-140
+packages/coding-agent/dist/core/crash-log.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/defaults.d.ts
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/core/defaults.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/defaults.js
+  h_b98c004121ae66 1-11
+packages/coding-agent/dist/core/defaults.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/diagnostics.d.ts
+  h_b98c004121ae66 1-15
+packages/coding-agent/dist/core/diagnostics.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/diagnostics.js
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/core/diagnostics.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/event-bus.d.ts
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/core/event-bus.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/event-bus.js
+  h_b98c004121ae66 1-25
+packages/coding-agent/dist/core/event-bus.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/exec.d.ts
+  h_b98c004121ae66 1-38
+packages/coding-agent/dist/core/exec.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/exec.js
+  h_b98c004121ae66 1-122
+packages/coding-agent/dist/core/exec.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/experimental.d.ts
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/core/experimental.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/experimental.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/core/experimental.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/export-html/ansi-to-html.d.ts
+  h_b98c004121ae66 1-27
+packages/coding-agent/dist/core/export-html/ansi-to-html.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/export-html/ansi-to-html.js
+  h_b98c004121ae66 1-286
+packages/coding-agent/dist/core/export-html/ansi-to-html.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/export-html/index.d.ts
+  h_b98c004121ae66 1-37
+packages/coding-agent/dist/core/export-html/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/export-html/index.js
+  h_b98c004121ae66 1-230
+packages/coding-agent/dist/core/export-html/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/export-html/template.css
+  h_b98c004121ae66 1-1085
+packages/coding-agent/dist/core/export-html/template.html
+  h_b98c004121ae66 1-56
+packages/coding-agent/dist/core/export-html/template.js
+  h_b98c004121ae66 1-2055
+packages/coding-agent/dist/core/export-html/tool-renderer.d.ts
+  h_b98c004121ae66 1-34
+packages/coding-agent/dist/core/export-html/tool-renderer.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/export-html/tool-renderer.js
+  h_b98c004121ae66 1-112
+packages/coding-agent/dist/core/export-html/tool-renderer.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/export-html/vendor/highlight.min.js
+  h_b98c004121ae66 1-1213
+packages/coding-agent/dist/core/export-html/vendor/marked-cjk-friendly.min.js
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/core/export-html/vendor/marked.min.js
+  h_b98c004121ae66 1-79
+packages/coding-agent/dist/core/extensions/index.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/core/extensions/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/index.js
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/core/extensions/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/jiti-loader.d.ts
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/core/extensions/jiti-loader.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/jiti-loader.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/core/extensions/jiti-loader.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/jiti-static-loader.d.ts
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/core/extensions/jiti-static-loader.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/jiti-static-loader.js
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/core/extensions/jiti-static-loader.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/loader.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/core/extensions/loader.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/loader.js
+  h_b98c004121ae66 1-732
+packages/coding-agent/dist/core/extensions/loader.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/pi-ai-extension-view.d.ts
+  h_b98c004121ae66 1-19
+packages/coding-agent/dist/core/extensions/pi-ai-extension-view.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/pi-ai-extension-view.js
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/core/extensions/pi-ai-extension-view.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/runner.d.ts
+  h_b98c004121ae66 1-216
+packages/coding-agent/dist/core/extensions/runner.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/runner.js
+  h_b98c004121ae66 1-1253
+packages/coding-agent/dist/core/extensions/runner.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/types.d.ts
+  h_b98c004121ae66 1-1776
+packages/coding-agent/dist/core/extensions/types.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/types.js
+  h_b98c004121ae66 1-48
+packages/coding-agent/dist/core/extensions/types.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/virtual-modules.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/core/extensions/virtual-modules.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/virtual-modules.js
+  h_b98c004121ae66 1-42
+packages/coding-agent/dist/core/extensions/virtual-modules.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/wrapper.d.ts
+  h_b98c004121ae66 1-20
+packages/coding-agent/dist/core/extensions/wrapper.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/extensions/wrapper.js
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/core/extensions/wrapper.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/footer-data-provider.d.ts
+  h_b98c004121ae66 1-64
+packages/coding-agent/dist/core/footer-data-provider.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/footer-data-provider.js
+  h_b98c004121ae66 1-336
+packages/coding-agent/dist/core/footer-data-provider.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/http-dispatcher.d.ts
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/core/http-dispatcher.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/http-dispatcher.js
+  h_b98c004121ae66 1-98
+packages/coding-agent/dist/core/http-dispatcher.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/index.d.ts
+  h_b98c004121ae66 1-14
+packages/coding-agent/dist/core/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/index.js
+  h_b98c004121ae66 1-13
+packages/coding-agent/dist/core/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/key-id-schema.d.ts
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/core/key-id-schema.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/key-id-schema.js
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/core/key-id-schema.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/keybindings-schema.d.ts
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/core/keybindings-schema.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/keybindings-schema.js
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/core/keybindings-schema.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/keybindings.d.ts
+  h_b98c004121ae66 1-563
+packages/coding-agent/dist/core/keybindings.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/keybindings.js
+  h_b98c004121ae66 1-336
+packages/coding-agent/dist/core/keybindings.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/mcp-config-schema.d.ts
+  h_b98c004121ae66 1-83
+packages/coding-agent/dist/core/mcp-config-schema.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/mcp-config-schema.js
+  h_b98c004121ae66 1-150
+packages/coding-agent/dist/core/mcp-config-schema.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/mcp-servers.d.ts
+  h_b98c004121ae66 1-80
+packages/coding-agent/dist/core/mcp-servers.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/mcp-servers.js
+  h_b98c004121ae66 1-165
+packages/coding-agent/dist/core/mcp-servers.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/messages.d.ts
+  h_b98c004121ae66 1-81
+packages/coding-agent/dist/core/messages.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/messages.js
+  h_b98c004121ae66 1-132
+packages/coding-agent/dist/core/messages.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/model-config.d.ts
+  h_b98c004121ae66 1-2049
+packages/coding-agent/dist/core/model-config.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/model-config.js
+  h_b98c004121ae66 1-167
+packages/coding-agent/dist/core/model-config.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/model-registry.d.ts
+  h_b98c004121ae66 1-63
+packages/coding-agent/dist/core/model-registry.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/model-registry.js
+  h_b98c004121ae66 1-144
+packages/coding-agent/dist/core/model-registry.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/model-resolver.d.ts
+  h_b98c004121ae66 1-129
+packages/coding-agent/dist/core/model-resolver.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/model-resolver.js
+  h_b98c004121ae66 1-432
+packages/coding-agent/dist/core/model-resolver.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/model-runtime.d.ts
+  h_b98c004121ae66 1-150
+packages/coding-agent/dist/core/model-runtime.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/model-runtime.js
+  h_b98c004121ae66 1-782
+packages/coding-agent/dist/core/model-runtime.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/models-store.d.ts
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/core/models-store.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/models-store.js
+  h_b98c004121ae66 1-115
+packages/coding-agent/dist/core/models-store.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/nested-tool-calls.d.ts
+  h_b98c004121ae66 1-103
+packages/coding-agent/dist/core/nested-tool-calls.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/nested-tool-calls.js
+  h_b98c004121ae66 1-179
+packages/coding-agent/dist/core/nested-tool-calls.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/output-guard.d.ts
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/core/output-guard.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/output-guard.js
+  h_b98c004121ae66 1-89
+packages/coding-agent/dist/core/output-guard.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/package-manager.d.ts
+  h_b98c004121ae66 1-256
+packages/coding-agent/dist/core/package-manager.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/package-manager.js
+  h_b98c004121ae66 1-2430
+packages/coding-agent/dist/core/package-manager.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/pi-ai-schemas.d.ts
+  h_b98c004121ae66 1-171
+packages/coding-agent/dist/core/pi-ai-schemas.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/pi-ai-schemas.js
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/core/pi-ai-schemas.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/pi-manifest.d.ts
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/core/pi-manifest.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/pi-manifest.js
+  h_b98c004121ae66 1-30
+packages/coding-agent/dist/core/pi-manifest.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/preferred-providers.d.ts
+  h_b98c004121ae66 1-17
+packages/coding-agent/dist/core/preferred-providers.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/preferred-providers.js
+  h_b98c004121ae66 1-24
+packages/coding-agent/dist/core/preferred-providers.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/project-trust.d.ts
+  h_b98c004121ae66 1-15
+packages/coding-agent/dist/core/project-trust.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/project-trust.js
+  h_b98c004121ae66 1-60
+packages/coding-agent/dist/core/project-trust.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/prompt-templates.d.ts
+  h_b98c004121ae66 1-59
+packages/coding-agent/dist/core/prompt-templates.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/prompt-templates.js
+  h_b98c004121ae66 1-283
+packages/coding-agent/dist/core/prompt-templates.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/provider-composer.d.ts
+  h_b98c004121ae66 1-107
+packages/coding-agent/dist/core/provider-composer.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/provider-composer.js
+  h_b98c004121ae66 1-495
+packages/coding-agent/dist/core/provider-composer.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/provider-matching.d.ts
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/core/provider-matching.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/provider-matching.js
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/core/provider-matching.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/radius-mcp.d.ts
+  h_b98c004121ae66 1-13
+packages/coding-agent/dist/core/radius-mcp.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/radius-mcp.js
+  h_b98c004121ae66 1-29
+packages/coding-agent/dist/core/radius-mcp.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/radius.d.ts
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/core/radius.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/radius.js
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/core/radius.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/remote-catalog-provider.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/core/remote-catalog-provider.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/remote-catalog-provider.js
+  h_b98c004121ae66 1-213
+packages/coding-agent/dist/core/remote-catalog-provider.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/resolve-config-value.d.ts
+  h_b98c004121ae66 1-32
+packages/coding-agent/dist/core/resolve-config-value.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/resolve-config-value.js
+  h_b98c004121ae66 1-253
+packages/coding-agent/dist/core/resolve-config-value.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/resource-loader.d.ts
+  h_b98c004121ae66 1-237
+packages/coding-agent/dist/core/resource-loader.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/resource-loader.js
+  h_b98c004121ae66 1-1027
+packages/coding-agent/dist/core/resource-loader.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/runtime-credentials.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/core/runtime-credentials.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/runtime-credentials.js
+  h_b98c004121ae66 1-53
+packages/coding-agent/dist/core/runtime-credentials.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/sdk.d.ts
+  h_b98c004121ae66 1-117
+packages/coding-agent/dist/core/sdk.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/sdk.js
+  h_b98c004121ae66 1-329
+packages/coding-agent/dist/core/sdk.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/session-cwd.d.ts
+  h_b98c004121ae66 1-26
+packages/coding-agent/dist/core/session-cwd.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/session-cwd.js
+  h_b98c004121ae66 1-46
+packages/coding-agent/dist/core/session-cwd.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/session-export.d.ts
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/core/session-export.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/session-export.js
+  h_b98c004121ae66 1-33
+packages/coding-agent/dist/core/session-export.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/session-manager.d.ts
+  h_b98c004121ae66 1-433
+packages/coding-agent/dist/core/session-manager.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/session-manager.js
+  h_b98c004121ae66 1-1569
+packages/coding-agent/dist/core/session-manager.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/settings-defaults.d.ts
+  h_b98c004121ae66 1-70
+packages/coding-agent/dist/core/settings-defaults.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/settings-defaults.js
+  h_b98c004121ae66 1-71
+packages/coding-agent/dist/core/settings-defaults.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/settings-diagnostics.d.ts
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/core/settings-diagnostics.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/settings-diagnostics.js
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/core/settings-diagnostics.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/settings-manager.d.ts
+  h_b98c004121ae66 1-255
+packages/coding-agent/dist/core/settings-manager.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/settings-manager.js
+  h_b98c004121ae66 1-1169
+packages/coding-agent/dist/core/settings-manager.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/settings-schema.d.ts
+  h_b98c004121ae66 1-246
+packages/coding-agent/dist/core/settings-schema.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/settings-schema.js
+  h_b98c004121ae66 1-314
+packages/coding-agent/dist/core/settings-schema.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/skills.d.ts
+  h_b98c004121ae66 1-63
+packages/coding-agent/dist/core/skills.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/skills.js
+  h_b98c004121ae66 1-409
+packages/coding-agent/dist/core/skills.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/slash-commands.d.ts
+  h_b98c004121ae66 1-15
+packages/coding-agent/dist/core/slash-commands.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/slash-commands.js
+  h_b98c004121ae66 1-28
+packages/coding-agent/dist/core/slash-commands.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/source-info.d.ts
+  h_b98c004121ae66 1-35
+packages/coding-agent/dist/core/source-info.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/source-info.js
+  h_b98c004121ae66 1-48
+packages/coding-agent/dist/core/source-info.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/system-prompt.d.ts
+  h_b98c004121ae66 1-88
+packages/coding-agent/dist/core/system-prompt.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/system-prompt.js
+  h_b98c004121ae66 1-159
+packages/coding-agent/dist/core/system-prompt.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/timings.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/core/timings.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/timings.js
+  h_b98c004121ae66 1-41
+packages/coding-agent/dist/core/timings.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/bash.d.ts
+  h_b98c004121ae66 1-103
+packages/coding-agent/dist/core/tools/bash.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/bash.js
+  h_b98c004121ae66 1-380
+packages/coding-agent/dist/core/tools/bash.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/edit-diff.d.ts
+  h_b98c004121ae66 1-110
+packages/coding-agent/dist/core/tools/edit-diff.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/edit-diff.js
+  h_b98c004121ae66 1-562
+packages/coding-agent/dist/core/tools/edit-diff.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/edit.d.ts
+  h_b98c004121ae66 1-44
+packages/coding-agent/dist/core/tools/edit.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/edit.js
+  h_b98c004121ae66 1-146
+packages/coding-agent/dist/core/tools/edit.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/file-mutation-queue.d.ts
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/core/tools/file-mutation-queue.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/file-mutation-queue.js
+  h_b98c004121ae66 1-52
+packages/coding-agent/dist/core/tools/file-mutation-queue.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/find.d.ts
+  h_b98c004121ae66 1-42
+packages/coding-agent/dist/core/tools/find.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/find.js
+  h_b98c004121ae66 1-308
+packages/coding-agent/dist/core/tools/find.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/grep.d.ts
+  h_b98c004121ae66 1-43
+packages/coding-agent/dist/core/tools/grep.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/grep.js
+  h_b98c004121ae66 1-266
+packages/coding-agent/dist/core/tools/grep.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/index.d.ts
+  h_b98c004121ae66 1-43
+packages/coding-agent/dist/core/tools/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/index.js
+  h_b98c004121ae66 1-129
+packages/coding-agent/dist/core/tools/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/ls.d.ts
+  h_b98c004121ae66 1-41
+packages/coding-agent/dist/core/tools/ls.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/ls.js
+  h_b98c004121ae66 1-127
+packages/coding-agent/dist/core/tools/ls.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/output-accumulator.d.ts
+  h_b98c004121ae66 1-75
+packages/coding-agent/dist/core/tools/output-accumulator.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/output-accumulator.js
+  h_b98c004121ae66 1-223
+packages/coding-agent/dist/core/tools/output-accumulator.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/path-utils.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/core/tools/path-utils.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/path-utils.js
+  h_b98c004121ae66 1-99
+packages/coding-agent/dist/core/tools/path-utils.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/powershell.d.ts
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/core/tools/powershell.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/powershell.js
+  h_b98c004121ae66 1-52
+packages/coding-agent/dist/core/tools/powershell.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/read.d.ts
+  h_b98c004121ae66 1-68
+packages/coding-agent/dist/core/tools/read.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/read.js
+  h_b98c004121ae66 1-297
+packages/coding-agent/dist/core/tools/read.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/render-utils.d.ts
+  h_b98c004121ae66 1-50
+packages/coding-agent/dist/core/tools/render-utils.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/render-utils.js
+  h_b98c004121ae66 1-153
+packages/coding-agent/dist/core/tools/render-utils.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/bash.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/core/tools/renderers/bash.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/bash.js
+  h_b98c004121ae66 1-95
+packages/coding-agent/dist/core/tools/renderers/bash.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/edit.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/core/tools/renderers/edit.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/edit.js
+  h_b98c004121ae66 1-168
+packages/coding-agent/dist/core/tools/renderers/edit.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/find.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/core/tools/renderers/find.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/find.js
+  h_b98c004121ae66 1-64
+packages/coding-agent/dist/core/tools/renderers/find.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/grep.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/core/tools/renderers/grep.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/grep.js
+  h_b98c004121ae66 1-69
+packages/coding-agent/dist/core/tools/renderers/grep.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/index.d.ts
+  h_b98c004121ae66 1-28
+packages/coding-agent/dist/core/tools/renderers/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/index.js
+  h_b98c004121ae66 1-47
+packages/coding-agent/dist/core/tools/renderers/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/ls.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/core/tools/renderers/ls.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/ls.js
+  h_b98c004121ae66 1-58
+packages/coding-agent/dist/core/tools/renderers/ls.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/read.d.ts
+  h_b98c004121ae66 1-11
+packages/coding-agent/dist/core/tools/renderers/read.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/read.js
+  h_b98c004121ae66 1-130
+packages/coding-agent/dist/core/tools/renderers/read.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/write.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/core/tools/renderers/write.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/renderers/write.js
+  h_b98c004121ae66 1-153
+packages/coding-agent/dist/core/tools/renderers/write.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/tool-definition-wrapper.d.ts
+  h_b98c004121ae66 1-26
+packages/coding-agent/dist/core/tools/tool-definition-wrapper.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/tool-definition-wrapper.js
+  h_b98c004121ae66 1-38
+packages/coding-agent/dist/core/tools/tool-definition-wrapper.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/truncate.d.ts
+  h_b98c004121ae66 1-74
+packages/coding-agent/dist/core/tools/truncate.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/truncate.js
+  h_b98c004121ae66 1-244
+packages/coding-agent/dist/core/tools/truncate.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/write.d.ts
+  h_b98c004121ae66 1-30
+packages/coding-agent/dist/core/tools/write.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/tools/write.js
+  h_b98c004121ae66 1-61
+packages/coding-agent/dist/core/tools/write.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/trust-manager.d.ts
+  h_b98c004121ae66 1-36
+packages/coding-agent/dist/core/trust-manager.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/trust-manager.js
+  h_b98c004121ae66 1-210
+packages/coding-agent/dist/core/trust-manager.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/usage-totals.d.ts
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/core/usage-totals.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/usage-totals.js
+  h_b98c004121ae66 1-84
+packages/coding-agent/dist/core/usage-totals.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/virtual-models.d.ts
+  h_b98c004121ae66 1-117
+packages/coding-agent/dist/core/virtual-models.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/core/virtual-models.js
+  h_b98c004121ae66 1-124
+packages/coding-agent/dist/core/virtual-models.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/execute.d.ts
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/extensions/codemode/execute.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/execute.js
+  h_b98c004121ae66 1-723
+packages/coding-agent/dist/extensions/codemode/execute.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/execute.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/extensions/codemode/execute.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/execute.lazy.js
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/extensions/codemode/execute.lazy.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/index.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/extensions/codemode/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/index.js
+  h_b98c004121ae66 1-53
+packages/coding-agent/dist/extensions/codemode/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/renderer.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/extensions/codemode/renderer.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/renderer.js
+  h_b98c004121ae66 1-147
+packages/coding-agent/dist/extensions/codemode/renderer.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/tool.d.ts
+  h_b98c004121ae66 1-111
+packages/coding-agent/dist/extensions/codemode/tool.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/tool.js
+  h_b98c004121ae66 1-173
+packages/coding-agent/dist/extensions/codemode/tool.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/worker.d.ts
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/extensions/codemode/worker.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/codemode/worker.js
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/extensions/codemode/worker.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/index.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/extensions/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/index.js
+  h_b98c004121ae66 1-13
+packages/coding-agent/dist/extensions/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/client.d.ts
+  h_b98c004121ae66 1-74
+packages/coding-agent/dist/extensions/llama/client.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/client.js
+  h_b98c004121ae66 1-324
+packages/coding-agent/dist/extensions/llama/client.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/huggingface.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/extensions/llama/huggingface.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/huggingface.js
+  h_b98c004121ae66 1-141
+packages/coding-agent/dist/extensions/llama/huggingface.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/index.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/extensions/llama/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/index.js
+  h_b98c004121ae66 1-217
+packages/coding-agent/dist/extensions/llama/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/model-kind.d.ts
+  h_b98c004121ae66 1-36
+packages/coding-agent/dist/extensions/llama/model-kind.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/model-kind.js
+  h_b98c004121ae66 1-86
+packages/coding-agent/dist/extensions/llama/model-kind.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/provider.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/extensions/llama/provider.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/provider.js
+  h_b98c004121ae66 1-258
+packages/coding-agent/dist/extensions/llama/provider.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/ui.d.ts
+  h_b98c004121ae66 1-42
+packages/coding-agent/dist/extensions/llama/ui.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/llama/ui.js
+  h_b98c004121ae66 1-442
+packages/coding-agent/dist/extensions/llama/ui.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/cli.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/extensions/mcp/cli.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/cli.js
+  h_b98c004121ae66 1-555
+packages/coding-agent/dist/extensions/mcp/cli.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/cli.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/extensions/mcp/cli.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/cli.lazy.js
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/extensions/mcp/cli.lazy.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/config.d.ts
+  h_b98c004121ae66 1-86
+packages/coding-agent/dist/extensions/mcp/config.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/config.js
+  h_b98c004121ae66 1-193
+packages/coding-agent/dist/extensions/mcp/config.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/index.d.ts
+  h_b98c004121ae66 1-79
+packages/coding-agent/dist/extensions/mcp/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/index.js
+  h_b98c004121ae66 1-1237
+packages/coding-agent/dist/extensions/mcp/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/log.d.ts
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/extensions/mcp/log.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/log.js
+  h_b98c004121ae66 1-66
+packages/coding-agent/dist/extensions/mcp/log.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/oauth.d.ts
+  h_b98c004121ae66 1-64
+packages/coding-agent/dist/extensions/mcp/oauth.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/oauth.js
+  h_b98c004121ae66 1-188
+packages/coding-agent/dist/extensions/mcp/oauth.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/resources.d.ts
+  h_b98c004121ae66 1-36
+packages/coding-agent/dist/extensions/mcp/resources.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/resources.js
+  h_b98c004121ae66 1-262
+packages/coding-agent/dist/extensions/mcp/resources.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/runtime.d.ts
+  h_b98c004121ae66 1-105
+packages/coding-agent/dist/extensions/mcp/runtime.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/runtime.js
+  h_b98c004121ae66 1-447
+packages/coding-agent/dist/extensions/mcp/runtime.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/runtime.lazy.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/extensions/mcp/runtime.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/runtime.lazy.js
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/extensions/mcp/runtime.lazy.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/tools.d.ts
+  h_b98c004121ae66 1-58
+packages/coding-agent/dist/extensions/mcp/tools.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/tools.js
+  h_b98c004121ae66 1-142
+packages/coding-agent/dist/extensions/mcp/tools.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/ui.d.ts
+  h_b98c004121ae66 1-61
+packages/coding-agent/dist/extensions/mcp/ui.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/mcp/ui.js
+  h_b98c004121ae66 1-195
+packages/coding-agent/dist/extensions/mcp/ui.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/tool-search/index.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/extensions/tool-search/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/tool-search/index.js
+  h_b98c004121ae66 1-15
+packages/coding-agent/dist/extensions/tool-search/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/tool-search/tool.d.ts
+  h_b98c004121ae66 1-40
+packages/coding-agent/dist/extensions/tool-search/tool.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/extensions/tool-search/tool.js
+  h_b98c004121ae66 1-82
+packages/coding-agent/dist/extensions/tool-search/tool.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/index.d.ts
+  h_b98c004121ae66 1-45
+packages/coding-agent/dist/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/index.js
+  h_b98c004121ae66 1-54
+packages/coding-agent/dist/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/main.d.ts
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/main.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/main.js
+  h_b98c004121ae66 1-920
+packages/coding-agent/dist/main.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/migrations.d.ts
+  h_b98c004121ae66 1-33
+packages/coding-agent/dist/migrations.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/migrations.js
+  h_b98c004121ae66 1-282
+packages/coding-agent/dist/migrations.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/diagnostics-stderr.d.ts
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/modes/diagnostics-stderr.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/diagnostics-stderr.js
+  h_b98c004121ae66 1-11
+packages/coding-agent/dist/modes/diagnostics-stderr.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/index.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/modes/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/index.js
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/modes/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/bug-report.d.ts
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/modes/interactive/bug-report.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/bug-report.js
+  h_b98c004121ae66 1-210
+packages/coding-agent/dist/modes/interactive/bug-report.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/chat-viewport.d.ts
+  h_b98c004121ae66 1-20
+packages/coding-agent/dist/modes/interactive/chat-viewport.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/chat-viewport.js
+  h_b98c004121ae66 1-28
+packages/coding-agent/dist/modes/interactive/chat-viewport.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/armin.d.ts
+  h_b98c004121ae66 1-37
+packages/coding-agent/dist/modes/interactive/components/armin.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/armin.js
+  h_b98c004121ae66 1-335
+packages/coding-agent/dist/modes/interactive/components/armin.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/assistant-message.d.ts
+  h_b98c004121ae66 1-30
+packages/coding-agent/dist/modes/interactive/components/assistant-message.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/assistant-message.js
+  h_b98c004121ae66 1-188
+packages/coding-agent/dist/modes/interactive/components/assistant-message.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/auth-url.d.ts
+  h_b98c004121ae66 1-14
+packages/coding-agent/dist/modes/interactive/components/auth-url.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/auth-url.js
+  h_b98c004121ae66 1-37
+packages/coding-agent/dist/modes/interactive/components/auth-url.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/bash-execution.d.ts
+  h_b98c004121ae66 1-39
+packages/coding-agent/dist/modes/interactive/components/bash-execution.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/bash-execution.js
+  h_b98c004121ae66 1-181
+packages/coding-agent/dist/modes/interactive/components/bash-execution.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/bordered-loader.d.ts
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/modes/interactive/components/bordered-loader.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/bordered-loader.js
+  h_b98c004121ae66 1-54
+packages/coding-agent/dist/modes/interactive/components/bordered-loader.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/branch-summary-message.d.ts
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/modes/interactive/components/branch-summary-message.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/branch-summary-message.js
+  h_b98c004121ae66 1-62
+packages/coding-agent/dist/modes/interactive/components/branch-summary-message.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/compaction-summary-message.d.ts
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/modes/interactive/components/compaction-summary-message.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/compaction-summary-message.js
+  h_b98c004121ae66 1-63
+packages/coding-agent/dist/modes/interactive/components/compaction-summary-message.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/config-selector.d.ts
+  h_b98c004121ae66 1-102
+packages/coding-agent/dist/modes/interactive/components/config-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/config-selector.js
+  h_b98c004121ae66 1-761
+packages/coding-agent/dist/modes/interactive/components/config-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/countdown-timer.d.ts
+  h_b98c004121ae66 1-14
+packages/coding-agent/dist/modes/interactive/components/countdown-timer.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/countdown-timer.js
+  h_b98c004121ae66 1-33
+packages/coding-agent/dist/modes/interactive/components/countdown-timer.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/custom-editor.d.ts
+  h_b98c004121ae66 1-30
+packages/coding-agent/dist/modes/interactive/components/custom-editor.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/custom-editor.js
+  h_b98c004121ae66 1-134
+packages/coding-agent/dist/modes/interactive/components/custom-editor.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/custom-entry.d.ts
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/modes/interactive/components/custom-entry.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/custom-entry.js
+  h_b98c004121ae66 1-59
+packages/coding-agent/dist/modes/interactive/components/custom-entry.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/custom-message.d.ts
+  h_b98c004121ae66 1-25
+packages/coding-agent/dist/modes/interactive/components/custom-message.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/custom-message.js
+  h_b98c004121ae66 1-96
+packages/coding-agent/dist/modes/interactive/components/custom-message.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/diff.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/modes/interactive/components/diff.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/diff.js
+  h_b98c004121ae66 1-139
+packages/coding-agent/dist/modes/interactive/components/diff.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/dynamic-border.d.ts
+  h_b98c004121ae66 1-15
+packages/coding-agent/dist/modes/interactive/components/dynamic-border.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/dynamic-border.js
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/modes/interactive/components/dynamic-border.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/earendil-announcement.d.ts
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/modes/interactive/components/earendil-announcement.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/earendil-announcement.js
+  h_b98c004121ae66 1-40
+packages/coding-agent/dist/modes/interactive/components/earendil-announcement.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/easter-egg-3d.d.ts
+  h_b98c004121ae66 1-170
+packages/coding-agent/dist/modes/interactive/components/easter-egg-3d.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/easter-egg-3d.js
+  h_b98c004121ae66 1-1500
+packages/coding-agent/dist/modes/interactive/components/easter-egg-3d.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/easter-egg-3d.lazy.d.ts
+  h_b98c004121ae66 1-11
+packages/coding-agent/dist/modes/interactive/components/easter-egg-3d.lazy.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/easter-egg-3d.lazy.js
+  h_b98c004121ae66 1-32
+packages/coding-agent/dist/modes/interactive/components/easter-egg-3d.lazy.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/easter-egg-radius.d.ts
+  h_b98c004121ae66 1-53
+packages/coding-agent/dist/modes/interactive/components/easter-egg-radius.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/easter-egg-radius.js
+  h_b98c004121ae66 1-247
+packages/coding-agent/dist/modes/interactive/components/easter-egg-radius.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/extension-editor.d.ts
+  h_b98c004121ae66 1-26
+packages/coding-agent/dist/modes/interactive/components/extension-editor.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/extension-editor.js
+  h_b98c004121ae66 1-107
+packages/coding-agent/dist/modes/interactive/components/extension-editor.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/extension-input.d.ts
+  h_b98c004121ae66 1-25
+packages/coding-agent/dist/modes/interactive/components/extension-input.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/extension-input.js
+  h_b98c004121ae66 1-67
+packages/coding-agent/dist/modes/interactive/components/extension-input.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/extension-selector.d.ts
+  h_b98c004121ae66 1-27
+packages/coding-agent/dist/modes/interactive/components/extension-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/extension-selector.js
+  h_b98c004121ae66 1-95
+packages/coding-agent/dist/modes/interactive/components/extension-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/first-time-setup.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/modes/interactive/components/first-time-setup.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/first-time-setup.js
+  h_b98c004121ae66 1-79
+packages/coding-agent/dist/modes/interactive/components/first-time-setup.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/footer.d.ts
+  h_b98c004121ae66 1-39
+packages/coding-agent/dist/modes/interactive/components/footer.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/footer.js
+  h_b98c004121ae66 1-265
+packages/coding-agent/dist/modes/interactive/components/footer.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/index.d.ts
+  h_b98c004121ae66 1-33
+packages/coding-agent/dist/modes/interactive/components/index.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/index.js
+  h_b98c004121ae66 1-34
+packages/coding-agent/dist/modes/interactive/components/index.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/keybinding-hints.d.ts
+  h_b98c004121ae66 1-13
+packages/coding-agent/dist/modes/interactive/components/keybinding-hints.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/keybinding-hints.js
+  h_b98c004121ae66 1-36
+packages/coding-agent/dist/modes/interactive/components/keybinding-hints.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/login-dialog.d.ts
+  h_b98c004121ae66 1-59
+packages/coding-agent/dist/modes/interactive/components/login-dialog.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/login-dialog.js
+  h_b98c004121ae66 1-272
+packages/coding-agent/dist/modes/interactive/components/login-dialog.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/markdown-transform.d.ts
+  h_b98c004121ae66 1-4
+packages/coding-agent/dist/modes/interactive/components/markdown-transform.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/markdown-transform.js
+  h_b98c004121ae66 1-20
+packages/coding-agent/dist/modes/interactive/components/markdown-transform.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/mermaid.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/modes/interactive/components/mermaid.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/mermaid.js
+  h_b98c004121ae66 1-89
+packages/coding-agent/dist/modes/interactive/components/mermaid.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/model-selector.d.ts
+  h_b98c004121ae66 1-61
+packages/coding-agent/dist/modes/interactive/components/model-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/model-selector.js
+  h_b98c004121ae66 1-384
+packages/coding-agent/dist/modes/interactive/components/model-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/oauth-selector.d.ts
+  h_b98c004121ae66 1-59
+packages/coding-agent/dist/modes/interactive/components/oauth-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/oauth-selector.js
+  h_b98c004121ae66 1-207
+packages/coding-agent/dist/modes/interactive/components/oauth-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/pi-logo.d.ts
+  h_b98c004121ae66 1-19
+packages/coding-agent/dist/modes/interactive/components/pi-logo.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/pi-logo.js
+  h_b98c004121ae66 1-37
+packages/coding-agent/dist/modes/interactive/components/pi-logo.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/provider-brand.d.ts
+  h_b98c004121ae66 1-14
+packages/coding-agent/dist/modes/interactive/components/provider-brand.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/provider-brand.js
+  h_b98c004121ae66 1-66
+packages/coding-agent/dist/modes/interactive/components/provider-brand.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/radius-login-selector.d.ts
+  h_b98c004121ae66 1-14
+packages/coding-agent/dist/modes/interactive/components/radius-login-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/radius-login-selector.js
+  h_b98c004121ae66 1-55
+packages/coding-agent/dist/modes/interactive/components/radius-login-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/scoped-models-selector.d.ts
+  h_b98c004121ae66 1-47
+packages/coding-agent/dist/modes/interactive/components/scoped-models-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/scoped-models-selector.js
+  h_b98c004121ae66 1-344
+packages/coding-agent/dist/modes/interactive/components/scoped-models-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/session-selector-search.d.ts
+  h_b98c004121ae66 1-27
+packages/coding-agent/dist/modes/interactive/components/session-selector-search.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/session-selector-search.js
+  h_b98c004121ae66 1-219
+packages/coding-agent/dist/modes/interactive/components/session-selector-search.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/session-selector.d.ts
+  h_b98c004121ae66 1-103
+packages/coding-agent/dist/modes/interactive/components/session-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/session-selector.js
+  h_b98c004121ae66 1-917
+packages/coding-agent/dist/modes/interactive/components/session-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/settings-selector.d.ts
+  h_b98c004121ae66 1-96
+packages/coding-agent/dist/modes/interactive/components/settings-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/settings-selector.js
+  h_b98c004121ae66 1-764
+packages/coding-agent/dist/modes/interactive/components/settings-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/settings-submenu.d.ts
+  h_b98c004121ae66 1-72
+packages/coding-agent/dist/modes/interactive/components/settings-submenu.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/settings-submenu.js
+  h_b98c004121ae66 1-171
+packages/coding-agent/dist/modes/interactive/components/settings-submenu.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/show-images-selector.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/modes/interactive/components/show-images-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/show-images-selector.js
+  h_b98c004121ae66 1-39
+packages/coding-agent/dist/modes/interactive/components/show-images-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/skill-invocation-message.d.ts
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/modes/interactive/components/skill-invocation-message.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/skill-invocation-message.js
+  h_b98c004121ae66 1-65
+packages/coding-agent/dist/modes/interactive/components/skill-invocation-message.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/status-indicator.d.ts
+  h_b98c004121ae66 1-30
+packages/coding-agent/dist/modes/interactive/components/status-indicator.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/status-indicator.js
+  h_b98c004121ae66 1-67
+packages/coding-agent/dist/modes/interactive/components/status-indicator.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/theme-selector.d.ts
+  h_b98c004121ae66 1-11
+packages/coding-agent/dist/modes/interactive/components/theme-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/theme-selector.js
+  h_b98c004121ae66 1-50
+packages/coding-agent/dist/modes/interactive/components/theme-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/themed-text.d.ts
+  h_b98c004121ae66 1-17
+packages/coding-agent/dist/modes/interactive/components/themed-text.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/themed-text.js
+  h_b98c004121ae66 1-29
+packages/coding-agent/dist/modes/interactive/components/themed-text.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/thinking-selector.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/modes/interactive/components/thinking-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/thinking-selector.js
+  h_b98c004121ae66 1-113
+packages/coding-agent/dist/modes/interactive/components/thinking-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/tool-execution.d.ts
+  h_b98c004121ae66 1-79
+packages/coding-agent/dist/modes/interactive/components/tool-execution.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/tool-execution.js
+  h_b98c004121ae66 1-338
+packages/coding-agent/dist/modes/interactive/components/tool-execution.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/tree-selector.d.ts
+  h_b98c004121ae66 1-96
+packages/coding-agent/dist/modes/interactive/components/tree-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/tree-selector.js
+  h_b98c004121ae66 1-1262
+packages/coding-agent/dist/modes/interactive/components/tree-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/trust-selector.d.ts
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/modes/interactive/components/trust-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/trust-selector.js
+  h_b98c004121ae66 1-91
+packages/coding-agent/dist/modes/interactive/components/trust-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/user-message-selector.d.ts
+  h_b98c004121ae66 1-31
+packages/coding-agent/dist/modes/interactive/components/user-message-selector.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/user-message-selector.js
+  h_b98c004121ae66 1-122
+packages/coding-agent/dist/modes/interactive/components/user-message-selector.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/user-message.d.ts
+  h_b98c004121ae66 1-19
+packages/coding-agent/dist/modes/interactive/components/user-message.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/user-message.js
+  h_b98c004121ae66 1-60
+packages/coding-agent/dist/modes/interactive/components/user-message.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/visual-truncate.d.ts
+  h_b98c004121ae66 1-48
+packages/coding-agent/dist/modes/interactive/components/visual-truncate.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/components/visual-truncate.js
+  h_b98c004121ae66 1-66
+packages/coding-agent/dist/modes/interactive/components/visual-truncate.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/external-editor.d.ts
+  h_b98c004121ae66 1-13
+packages/coding-agent/dist/modes/interactive/external-editor.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/external-editor.js
+  h_b98c004121ae66 1-60
+packages/coding-agent/dist/modes/interactive/external-editor.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/interactive-mode.d.ts
+  h_b98c004121ae66 1-539
+packages/coding-agent/dist/modes/interactive/interactive-mode.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/interactive-mode.js
+  h_b98c004121ae66 1-6246
+packages/coding-agent/dist/modes/interactive/interactive-mode.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/model-catalog-refresh.d.ts
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/modes/interactive/model-catalog-refresh.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/model-catalog-refresh.js
+  h_b98c004121ae66 1-34
+packages/coding-agent/dist/modes/interactive/model-catalog-refresh.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/model-search.d.ts
+  h_b98c004121ae66 1-27
+packages/coding-agent/dist/modes/interactive/model-search.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/model-search.js
+  h_b98c004121ae66 1-47
+packages/coding-agent/dist/modes/interactive/model-search.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/program-resume-reporter.d.ts
+  h_b98c004121ae66 1-32
+packages/coding-agent/dist/modes/interactive/program-resume-reporter.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/program-resume-reporter.js
+  h_b98c004121ae66 1-56
+packages/coding-agent/dist/modes/interactive/program-resume-reporter.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/program-status-reporter.d.ts
+  h_b98c004121ae66 1-36
+packages/coding-agent/dist/modes/interactive/program-status-reporter.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/program-status-reporter.js
+  h_b98c004121ae66 1-114
+packages/coding-agent/dist/modes/interactive/program-status-reporter.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/session-share.d.ts
+  h_b98c004121ae66 1-18
+packages/coding-agent/dist/modes/interactive/session-share.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/session-share.js
+  h_b98c004121ae66 1-205
+packages/coding-agent/dist/modes/interactive/session-share.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/dark.json
+  h_b98c004121ae66 1-78
+packages/coding-agent/dist/modes/interactive/theme/light.json
+  h_b98c004121ae66 1-78
+packages/coding-agent/dist/modes/interactive/theme/system-theme.d.ts
+  h_b98c004121ae66 1-55
+packages/coding-agent/dist/modes/interactive/theme/system-theme.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/system-theme.js
+  h_b98c004121ae66 1-546
+packages/coding-agent/dist/modes/interactive/theme/system-theme.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/theme-controller.d.ts
+  h_b98c004121ae66 1-81
+packages/coding-agent/dist/modes/interactive/theme/theme-controller.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/theme-controller.js
+  h_b98c004121ae66 1-210
+packages/coding-agent/dist/modes/interactive/theme/theme-controller.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/theme-schema.d.ts
+  h_b98c004121ae66 1-28
+packages/coding-agent/dist/modes/interactive/theme/theme-schema.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/theme-schema.js
+  h_b98c004121ae66 1-105
+packages/coding-agent/dist/modes/interactive/theme/theme-schema.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/theme-tokens.d.ts
+  h_b98c004121ae66 1-257
+packages/coding-agent/dist/modes/interactive/theme/theme-tokens.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/theme-tokens.js
+  h_b98c004121ae66 1-94
+packages/coding-agent/dist/modes/interactive/theme/theme-tokens.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/theme.d.ts
+  h_b98c004121ae66 1-165
+packages/coding-agent/dist/modes/interactive/theme/theme.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/theme/theme.js
+  h_b98c004121ae66 1-918
+packages/coding-agent/dist/modes/interactive/theme/theme.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/tui-renderer.d.ts
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/modes/interactive/tui-renderer.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/interactive/tui-renderer.js
+  h_b98c004121ae66 1-67
+packages/coding-agent/dist/modes/interactive/tui-renderer.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/json-event.d.ts
+  h_b98c004121ae66 1-34
+packages/coding-agent/dist/modes/json-event.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/json-event.js
+  h_b98c004121ae66 1-29
+packages/coding-agent/dist/modes/json-event.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/print-mode.d.ts
+  h_b98c004121ae66 1-28
+packages/coding-agent/dist/modes/print-mode.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/print-mode.js
+  h_b98c004121ae66 1-155
+packages/coding-agent/dist/modes/print-mode.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/rpc/jsonl.d.ts
+  h_b98c004121ae66 1-17
+packages/coding-agent/dist/modes/rpc/jsonl.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/rpc/jsonl.js
+  h_b98c004121ae66 1-49
+packages/coding-agent/dist/modes/rpc/jsonl.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/rpc/rpc-client.d.ts
+  h_b98c004121ae66 1-254
+packages/coding-agent/dist/modes/rpc/rpc-client.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/rpc/rpc-client.js
+  h_b98c004121ae66 1-499
+packages/coding-agent/dist/modes/rpc/rpc-client.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/rpc/rpc-mode.d.ts
+  h_b98c004121ae66 1-20
+packages/coding-agent/dist/modes/rpc/rpc-mode.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/rpc/rpc-mode.js
+  h_b98c004121ae66 1-677
+packages/coding-agent/dist/modes/rpc/rpc-mode.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/rpc/rpc-types.d.ts
+  h_b98c004121ae66 1-478
+packages/coding-agent/dist/modes/rpc/rpc-types.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/modes/rpc/rpc-types.js
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/modes/rpc/rpc-types.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/package-manager-cli.d.ts
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/package-manager-cli.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/package-manager-cli.js
+  h_b98c004121ae66 1-1178
+packages/coding-agent/dist/package-manager-cli.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/rpc-entry.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/rpc-entry.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/rpc-entry.js
+  h_b98c004121ae66 1-11
+packages/coding-agent/dist/rpc-entry.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/abort.d.ts
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/utils/abort.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/abort.js
+  h_b98c004121ae66 1-48
+packages/coding-agent/dist/utils/abort.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/ansi.d.ts
+  h_b98c004121ae66 1-10
+packages/coding-agent/dist/utils/ansi.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/ansi.js
+  h_b98c004121ae66 1-74
+packages/coding-agent/dist/utils/ansi.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/changelog.d.ts
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/utils/changelog.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/changelog.js
+  h_b98c004121ae66 1-172
+packages/coding-agent/dist/utils/changelog.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/child-process.d.ts
+  h_b98c004121ae66 1-18
+packages/coding-agent/dist/utils/child-process.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/child-process.js
+  h_b98c004121ae66 1-106
+packages/coding-agent/dist/utils/child-process.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/clipboard-command.d.ts
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/utils/clipboard-command.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/clipboard-command.js
+  h_b98c004121ae66 1-52
+packages/coding-agent/dist/utils/clipboard-command.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/clipboard-image.d.ts
+  h_b98c004121ae66 1-11
+packages/coding-agent/dist/utils/clipboard-image.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/clipboard-image.js
+  h_b98c004121ae66 1-214
+packages/coding-agent/dist/utils/clipboard-image.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/clipboard.d.ts
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/utils/clipboard.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/clipboard.js
+  h_b98c004121ae66 1-162
+packages/coding-agent/dist/utils/clipboard.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/exif-orientation.d.ts
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/utils/exif-orientation.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/exif-orientation.js
+  h_b98c004121ae66 1-157
+packages/coding-agent/dist/utils/exif-orientation.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/flush-stdout.d.ts
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/utils/flush-stdout.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/flush-stdout.js
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/utils/flush-stdout.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/frontmatter.d.ts
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/utils/frontmatter.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/frontmatter.js
+  h_b98c004121ae66 1-27
+packages/coding-agent/dist/utils/frontmatter.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/fs-watch.d.ts
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/utils/fs-watch.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/fs-watch.js
+  h_b98c004121ae66 1-25
+packages/coding-agent/dist/utils/fs-watch.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/git.d.ts
+  h_b98c004121ae66 1-26
+packages/coding-agent/dist/utils/git.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/git.js
+  h_b98c004121ae66 1-195
+packages/coding-agent/dist/utils/git.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/html.d.ts
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/utils/html.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/html.js
+  h_b98c004121ae66 1-40
+packages/coding-agent/dist/utils/html.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-convert.d.ts
+  h_b98c004121ae66 1-22
+packages/coding-agent/dist/utils/image-convert.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-convert.js
+  h_b98c004121ae66 1-84
+packages/coding-agent/dist/utils/image-convert.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-process.d.ts
+  h_b98c004121ae66 1-18
+packages/coding-agent/dist/utils/image-process.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-process.js
+  h_b98c004121ae66 1-83
+packages/coding-agent/dist/utils/image-process.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-resize-core.d.ts
+  h_b98c004121ae66 1-42
+packages/coding-agent/dist/utils/image-resize-core.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-resize-core.js
+  h_b98c004121ae66 1-131
+packages/coding-agent/dist/utils/image-resize-core.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-resize-worker.d.ts
+  h_b98c004121ae66 1-2
+packages/coding-agent/dist/utils/image-resize-worker.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-resize-worker.js
+  h_b98c004121ae66 1-32
+packages/coding-agent/dist/utils/image-resize-worker.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-resize.d.ts
+  h_b98c004121ae66 1-16
+packages/coding-agent/dist/utils/image-resize.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/image-resize.js
+  h_b98c004121ae66 1-98
+packages/coding-agent/dist/utils/image-resize.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/json.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/utils/json.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/json.js
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/utils/json.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/management-http.d.ts
+  h_b98c004121ae66 1-25
+packages/coding-agent/dist/utils/management-http.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/management-http.js
+  h_b98c004121ae66 1-54
+packages/coding-agent/dist/utils/management-http.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/mime.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/utils/mime.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/mime.js
+  h_b98c004121ae66 1-110
+packages/coding-agent/dist/utils/mime.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/open-browser.d.ts
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/utils/open-browser.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/open-browser.js
+  h_b98c004121ae66 1-25
+packages/coding-agent/dist/utils/open-browser.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/output-files.d.ts
+  h_b98c004121ae66 1-31
+packages/coding-agent/dist/utils/output-files.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/output-files.js
+  h_b98c004121ae66 1-65
+packages/coding-agent/dist/utils/output-files.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/paths.d.ts
+  h_b98c004121ae66 1-51
+packages/coding-agent/dist/utils/paths.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/paths.js
+  h_b98c004121ae66 1-156
+packages/coding-agent/dist/utils/paths.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/photon.d.ts
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/utils/photon.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/photon.js
+  h_b98c004121ae66 1-121
+packages/coding-agent/dist/utils/photon.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/pi-user-agent.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/utils/pi-user-agent.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/pi-user-agent.js
+  h_b98c004121ae66 1-6
+packages/coding-agent/dist/utils/pi-user-agent.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/shell.d.ts
+  h_b98c004121ae66 1-36
+packages/coding-agent/dist/utils/shell.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/shell.js
+  h_b98c004121ae66 1-308
+packages/coding-agent/dist/utils/shell.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/sleep.d.ts
+  h_b98c004121ae66 1-5
+packages/coding-agent/dist/utils/sleep.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/sleep.js
+  h_b98c004121ae66 1-17
+packages/coding-agent/dist/utils/sleep.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/syntax-highlight.d.ts
+  h_b98c004121ae66 1-18
+packages/coding-agent/dist/utils/syntax-highlight.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/syntax-highlight.js
+  h_b98c004121ae66 1-191
+packages/coding-agent/dist/utils/syntax-highlight.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/terminal-question.d.ts
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/utils/terminal-question.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/terminal-question.js
+  h_b98c004121ae66 1-24
+packages/coding-agent/dist/utils/terminal-question.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/text.d.ts
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/utils/text.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/text.js
+  h_b98c004121ae66 1-9
+packages/coding-agent/dist/utils/text.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/tool-result-images.d.ts
+  h_b98c004121ae66 1-21
+packages/coding-agent/dist/utils/tool-result-images.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/tool-result-images.js
+  h_b98c004121ae66 1-48
+packages/coding-agent/dist/utils/tool-result-images.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/tools-manager.d.ts
+  h_b98c004121ae66 1-14
+packages/coding-agent/dist/utils/tools-manager.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/tools-manager.js
+  h_b98c004121ae66 1-340
+packages/coding-agent/dist/utils/tools-manager.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/version-check.d.ts
+  h_b98c004121ae66 1-19
+packages/coding-agent/dist/utils/version-check.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/version-check.js
+  h_b98c004121ae66 1-79
+packages/coding-agent/dist/utils/version-check.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/web-url.d.ts
+  h_b98c004121ae66 1-12
+packages/coding-agent/dist/utils/web-url.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/web-url.js
+  h_b98c004121ae66 1-20
+packages/coding-agent/dist/utils/web-url.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/windows-self-update.d.ts
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/utils/windows-self-update.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/windows-self-update.js
+  h_b98c004121ae66 1-77
+packages/coding-agent/dist/utils/windows-self-update.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/wsl.d.ts
+  h_b98c004121ae66 1-8
+packages/coding-agent/dist/utils/wsl.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/wsl.js
+  h_b98c004121ae66 1-23
+packages/coding-agent/dist/utils/wsl.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/zip.d.ts
+  h_b98c004121ae66 1-7
+packages/coding-agent/dist/utils/zip.d.ts.map
+  h_b98c004121ae66 1
+packages/coding-agent/dist/utils/zip.js
+  h_b98c004121ae66 1-60
+packages/coding-agent/dist/utils/zip.js.map
+  h_b98c004121ae66 1
+packages/coding-agent/docs/cli-integration.md
+  h_b98c004121ae66 1-106
+packages/coding-agent/docs/cli.md
+  h_b98c004121ae66 1-358
+packages/coding-agent/docs/codemode.md
+  h_b98c004121ae66 1-254
+packages/coding-agent/docs/compaction.md
+  h_b98c004121ae66 1-463
+packages/coding-agent/docs/configuration.md
+  h_b98c004121ae66 1-47
+packages/coding-agent/docs/containerization.md
+  h_b98c004121ae66 1-183
+packages/coding-agent/docs/custom-provider.md
+  h_b98c004121ae66 1-231
+packages/coding-agent/docs/docs.json
+  h_b98c004121ae66 1-224
+packages/coding-agent/docs/environment-variables.md
+  h_b98c004121ae66 1-103
+packages/coding-agent/docs/extensions.md
+  h_b98c004121ae66 1-3394
+packages/coding-agent/docs/how-pi-works.md
+  h_b98c004121ae66 1-49
+packages/coding-agent/docs/index.md
+  h_b98c004121ae66 1-39
+packages/coding-agent/docs/json.md
+  h_b98c004121ae66 1-226
+packages/coding-agent/docs/keybindings.md
+  h_b98c004121ae66 1-195
+packages/coding-agent/docs/llama-cpp.md
+  h_b98c004121ae66 1-142
+packages/coding-agent/docs/mcp.md
+  h_b98c004121ae66 1-301
+packages/coding-agent/docs/message-types.md
+  h_b98c004121ae66 1-280
+packages/coding-agent/docs/models-configuration.md
+  h_b98c004121ae66 1-213
+packages/coding-agent/docs/models.md
+  h_b98c004121ae66 1-248
+packages/coding-agent/docs/nvidia-rtx-llama-cpp.md
+  h_b98c004121ae66 1-96
+packages/coding-agent/docs/packages.md
+  h_b98c004121ae66 1-153
+packages/coding-agent/docs/prompt-templates.md
+  h_b98c004121ae66 1-59
+packages/coding-agent/docs/providers.md
+  h_b98c004121ae66 1-251
+packages/coding-agent/docs/quickstart.md
+  h_b98c004121ae66 1-140
+packages/coding-agent/docs/rpc-commands.md
+  h_b98c004121ae66 1-860
+packages/coding-agent/docs/rpc-extension-ui.md
+  h_b98c004121ae66 1-200
+packages/coding-agent/docs/rpc.md
+  h_b98c004121ae66 1-195
+packages/coding-agent/docs/sdk.md
+  h_b98c004121ae66 1-147
+packages/coding-agent/docs/security.md
+  h_b98c004121ae66 1-99
+packages/coding-agent/docs/session-format.md
+  h_b98c004121ae66 1-293
+packages/coding-agent/docs/sessions.md
+  h_b98c004121ae66 1-82
+packages/coding-agent/docs/settings.md
+  h_b98c004121ae66 1-175
+packages/coding-agent/docs/shell-aliases.md
+  h_b98c004121ae66 1-93
+packages/coding-agent/docs/skills.md
+  h_b98c004121ae66 1-93
+packages/coding-agent/docs/slash-commands.md
+  h_b98c004121ae66 1-61
+packages/coding-agent/docs/subscriptions.md
+  h_b98c004121ae66 1-118
+packages/coding-agent/docs/terminal-setup.md
+  h_b98c004121ae66 1-290
+packages/coding-agent/docs/termux.md
+  h_b98c004121ae66 1-117
+packages/coding-agent/docs/themes.md
+  h_b98c004121ae66 1-138
+packages/coding-agent/docs/tmux.md
+  h_b98c004121ae66 1-61
+packages/coding-agent/docs/tui.md
+  h_b98c004121ae66 1-199
+packages/coding-agent/docs/usage.md
+  h_b98c004121ae66 1-94
+packages/coding-agent/docs/virtual-models.md
+  h_b98c004121ae66 1-114
+packages/coding-agent/docs/windows.md
+  h_b98c004121ae66 1-109
+packages/coding-agent/examples/README.md
+  h_b98c004121ae66 1-36
+packages/coding-agent/examples/extensions/README.md
+  h_b98c004121ae66 1-215
+packages/coding-agent/examples/extensions/auto-commit-on-exit.ts
+  h_b98c004121ae66 1-49
+packages/coding-agent/examples/extensions/bash-spawn-hook.ts
+  h_b98c004121ae66 1-30
+packages/coding-agent/examples/extensions/bookmark.ts
+  h_b98c004121ae66 1-50
+packages/coding-agent/examples/extensions/border-status-editor.ts
+  h_b98c004121ae66 1-150
+packages/coding-agent/examples/extensions/built-in-tool-renderer.ts
+  h_b98c004121ae66 1-225
+packages/coding-agent/examples/extensions/claude-rules.ts
+  h_b98c004121ae66 1-86
+packages/coding-agent/examples/extensions/commands.ts
+  h_b98c004121ae66 1-72
+packages/coding-agent/examples/extensions/confirm-destructive.ts
+  h_b98c004121ae66 1-59
+packages/coding-agent/examples/extensions/custom-compaction.ts
+  h_b98c004121ae66 1-117
+packages/coding-agent/examples/extensions/custom-footer.ts
+  h_b98c004121ae66 1-64
+packages/coding-agent/examples/extensions/custom-header.ts
+  h_b98c004121ae66 1-73
+packages/coding-agent/examples/extensions/custom-provider-anthropic/index.ts
+  h_b98c004121ae66 1-613
+packages/coding-agent/examples/extensions/custom-provider-anthropic/package-lock.json
+  h_b98c004121ae66 1-24
+packages/coding-agent/examples/extensions/custom-provider-anthropic/package.json
+  h_b98c004121ae66 1-19
+packages/coding-agent/examples/extensions/custom-provider-gitlab-duo/index.ts
+  h_b98c004121ae66 1-405
+packages/coding-agent/examples/extensions/custom-provider-gitlab-duo/package.json
+  h_b98c004121ae66 1-16
+packages/coding-agent/examples/extensions/custom-provider-gitlab-duo/test.ts
+  h_b98c004121ae66 1-82
+packages/coding-agent/examples/extensions/debug-provider.ts
+  h_b98c004121ae66 1-90
+packages/coding-agent/examples/extensions/dirty-repo-guard.ts
+  h_b98c004121ae66 1-56
+packages/coding-agent/examples/extensions/doom-overlay/README.md
+  h_b98c004121ae66 1-46
+packages/coding-agent/examples/extensions/doom-overlay/doom-component.ts
+  h_b98c004121ae66 1-132
+packages/coding-agent/examples/extensions/doom-overlay/doom-engine.ts
+  h_b98c004121ae66 1-173
+packages/coding-agent/examples/extensions/doom-overlay/doom-keys.ts
+  h_b98c004121ae66 1-104
+packages/coding-agent/examples/extensions/doom-overlay/doom/build.sh
+  h_b98c004121ae66 1-152
+packages/coding-agent/examples/extensions/doom-overlay/doom/build/doom.js
+  h_b98c004121ae66 1-21
+packages/coding-agent/examples/extensions/doom-overlay/doom/doomgeneric_pi.c
+  h_b98c004121ae66 1-72
+packages/coding-agent/examples/extensions/doom-overlay/index.ts
+  h_b98c004121ae66 1-74
+packages/coding-agent/examples/extensions/doom-overlay/wad-finder.ts
+  h_b98c004121ae66 1-55
+packages/coding-agent/examples/extensions/dynamic-resources/SKILL.md
+  h_b98c004121ae66 1-8
+packages/coding-agent/examples/extensions/dynamic-resources/dynamic.json
+  h_b98c004121ae66 1-81
+packages/coding-agent/examples/extensions/dynamic-resources/dynamic.md
+  h_b98c004121ae66 1-5
+packages/coding-agent/examples/extensions/dynamic-resources/index.ts
+  h_b98c004121ae66 1-15
+packages/coding-agent/examples/extensions/dynamic-tools.ts
+  h_b98c004121ae66 1-74
+packages/coding-agent/examples/extensions/entry-renderer.ts
+  h_b98c004121ae66 1-41
+packages/coding-agent/examples/extensions/event-bus.ts
+  h_b98c004121ae66 1-43
+packages/coding-agent/examples/extensions/file-trigger.ts
+  h_b98c004121ae66 1-41
+packages/coding-agent/examples/extensions/git-checkpoint.ts
+  h_b98c004121ae66 1-53
+packages/coding-agent/examples/extensions/git-merge-and-resolve.ts
+  h_b98c004121ae66 1-115
+packages/coding-agent/examples/extensions/github-issue-autocomplete.ts
+  h_b98c004121ae66 1-185
+packages/coding-agent/examples/extensions/gondolin/index.ts
+  h_b98c004121ae66 1-528
+packages/coding-agent/examples/extensions/gondolin/package-lock.json
+  h_b98c004121ae66 1-175
+packages/coding-agent/examples/extensions/gondolin/package.json
+  h_b98c004121ae66 1-19
+packages/coding-agent/examples/extensions/handoff.ts
+  h_b98c004121ae66 1-190
+packages/coding-agent/examples/extensions/hello.ts
+  h_b98c004121ae66 1-26
+packages/coding-agent/examples/extensions/hidden-thinking-label.ts
+  h_b98c004121ae66 1-53
+packages/coding-agent/examples/extensions/inline-bash.ts
+  h_b98c004121ae66 1-94
+packages/coding-agent/examples/extensions/input-transform-streaming.ts
+  h_b98c004121ae66 1-39
+packages/coding-agent/examples/extensions/input-transform.ts
+  h_b98c004121ae66 1-43
+packages/coding-agent/examples/extensions/interactive-shell.ts
+  h_b98c004121ae66 1-196
+packages/coding-agent/examples/extensions/jev-router.ts
+  h_b98c004121ae66 1-113
+packages/coding-agent/examples/extensions/mac-system-theme.ts
+  h_b98c004121ae66 1-47
+packages/coding-agent/examples/extensions/message-renderer.ts
+  h_b98c004121ae66 1-59
+packages/coding-agent/examples/extensions/minimal-mode.ts
+  h_b98c004121ae66 1-353
+packages/coding-agent/examples/extensions/modal-editor.ts
+  h_b98c004121ae66 1-85
+packages/coding-agent/examples/extensions/model-status.ts
+  h_b98c004121ae66 1-31
+packages/coding-agent/examples/extensions/notify.ts
+  h_b98c004121ae66 1-57
+packages/coding-agent/examples/extensions/overlay-qa-tests.ts
+  h_b98c004121ae66 1-1456
+packages/coding-agent/examples/extensions/overlay-test.ts
+  h_b98c004121ae66 1-165
+packages/coding-agent/examples/extensions/permission-gate.ts
+  h_b98c004121ae66 1-34
+packages/coding-agent/examples/extensions/pirate.ts
+  h_b98c004121ae66 1-47
+packages/coding-agent/examples/extensions/plan-mode/README.md
+  h_b98c004121ae66 1-66
+packages/coding-agent/examples/extensions/plan-mode/index.ts
+  h_b98c004121ae66 1-404
+packages/coding-agent/examples/extensions/plan-mode/utils.ts
+  h_b98c004121ae66 1-194
+packages/coding-agent/examples/extensions/preset.ts
+  h_b98c004121ae66 1-438
+packages/coding-agent/examples/extensions/project-trust.ts
+  h_b98c004121ae66 1-64
+packages/coding-agent/examples/extensions/prompt-customizer.ts
+  h_b98c004121ae66 1-49
+packages/coding-agent/examples/extensions/protected-paths.ts
+  h_b98c004121ae66 1-30
+packages/coding-agent/examples/extensions/provider-payload.ts
+  h_b98c004121ae66 1-18
+packages/coding-agent/examples/extensions/qna.ts
+  h_b98c004121ae66 1-118
+packages/coding-agent/examples/extensions/question.ts
+  h_b98c004121ae66 1-286
+packages/coding-agent/examples/extensions/questionnaire.ts
+  h_b98c004121ae66 1-448
+packages/coding-agent/examples/extensions/rainbow-editor.ts
+  h_b98c004121ae66 1-88
+packages/coding-agent/examples/extensions/reload-runtime.ts
+  h_b98c004121ae66 1-49
+packages/coding-agent/examples/extensions/rpc-demo.ts
+  h_b98c004121ae66 1-118
+packages/coding-agent/examples/extensions/send-user-message.ts
+  h_b98c004121ae66 1-97
+packages/coding-agent/examples/extensions/session-name.ts
+  h_b98c004121ae66 1-27
+packages/coding-agent/examples/extensions/shutdown-command.ts
+  h_b98c004121ae66 1-63
+packages/coding-agent/examples/extensions/snake.ts
+  h_b98c004121ae66 1-343
+packages/coding-agent/examples/extensions/space-invaders.ts
+  h_b98c004121ae66 1-560
+packages/coding-agent/examples/extensions/ssh.ts
+  h_b98c004121ae66 1-220
+packages/coding-agent/examples/extensions/status-line.ts
+  h_b98c004121ae66 1-32
+packages/coding-agent/examples/extensions/structured-output.ts
+  h_b98c004121ae66 1-65
+packages/coding-agent/examples/extensions/subagent/README.md
+  h_b98c004121ae66 1-180
+packages/coding-agent/examples/extensions/subagent/agents.ts
+  h_b98c004121ae66 1-157
+packages/coding-agent/examples/extensions/subagent/agents/planner.md
+  h_b98c004121ae66 1-37
+packages/coding-agent/examples/extensions/subagent/agents/reviewer.md
+  h_b98c004121ae66 1-35
+packages/coding-agent/examples/extensions/subagent/agents/scout.md
+  h_b98c004121ae66 1-50
+packages/coding-agent/examples/extensions/subagent/agents/worker.md
+  h_b98c004121ae66 1-24
+packages/coding-agent/examples/extensions/subagent/index.ts
+  h_b98c004121ae66 1-1258
+packages/coding-agent/examples/extensions/subagent/prompts/implement-and-review.md
+  h_b98c004121ae66 1-10
+packages/coding-agent/examples/extensions/subagent/prompts/implement.md
+  h_b98c004121ae66 1-10
+packages/coding-agent/examples/extensions/subagent/prompts/scout-and-plan.md
+  h_b98c004121ae66 1-9
+packages/coding-agent/examples/extensions/summarize.ts
+  h_b98c004121ae66 1-199
+packages/coding-agent/examples/extensions/system-prompt-header.ts
+  h_b98c004121ae66 1-17
+packages/coding-agent/examples/extensions/tic-tac-toe.ts
+  h_b98c004121ae66 1-1008
+packages/coding-agent/examples/extensions/timed-confirm.ts
+  h_b98c004121ae66 1-70
+packages/coding-agent/examples/extensions/titlebar-spinner.ts
+  h_b98c004121ae66 1-58
+packages/coding-agent/examples/extensions/todo.ts
+  h_b98c004121ae66 1-304
+packages/coding-agent/examples/extensions/tool-override.ts
+  h_b98c004121ae66 1-144
+packages/coding-agent/examples/extensions/tools.ts
+  h_b98c004121ae66 1-148
+packages/coding-agent/examples/extensions/trigger-compact.ts
+  h_b98c004121ae66 1-50
+packages/coding-agent/examples/extensions/truncated-tool.ts
+  h_b98c004121ae66 1-195
+packages/coding-agent/examples/extensions/widget-placement.ts
+  h_b98c004121ae66 1-9
+packages/coding-agent/examples/extensions/with-deps/index.ts
+  h_b98c004121ae66 1-32
+packages/coding-agent/examples/extensions/with-deps/package-lock.json
+  h_b98c004121ae66 1-31
+packages/coding-agent/examples/extensions/with-deps/package.json
+  h_b98c004121ae66 1-22
+packages/coding-agent/examples/extensions/working-indicator.ts
+  h_b98c004121ae66 1-123
+packages/coding-agent/examples/extensions/working-message-test.ts
+  h_b98c004121ae66 1-25
+packages/coding-agent/examples/rpc-client.ts
+  h_b98c004121ae66 1-35
+packages/coding-agent/examples/rpc-extension-ui.ts
+  h_b98c004121ae66 1-662
+packages/coding-agent/examples/sdk/01-minimal.ts
+  h_b98c004121ae66 1-26
+packages/coding-agent/examples/sdk/02-custom-model.ts
+  h_b98c004121ae66 1-49
+packages/coding-agent/examples/sdk/03-custom-prompt.ts
+  h_b98c004121ae66 1-75
+packages/coding-agent/examples/sdk/04-skills.ts
+  h_b98c004121ae66 1-55
+packages/coding-agent/examples/sdk/05-tools.ts
+  h_b98c004121ae66 1-48
+packages/coding-agent/examples/sdk/06-extensions.ts
+  h_b98c004121ae66 1-99
+packages/coding-agent/examples/sdk/07-context-files.ts
+  h_b98c004121ae66 1-47
+packages/coding-agent/examples/sdk/08-prompt-templates.ts
+  h_b98c004121ae66 1-51
+packages/coding-agent/examples/sdk/09-api-keys-and-oauth.ts
+  h_b98c004121ae66 1-34
+packages/coding-agent/examples/sdk/10-settings.ts
+  h_b98c004121ae66 1-53
+packages/coding-agent/examples/sdk/11-sessions.ts
+  h_b98c004121ae66 1-52
+packages/coding-agent/examples/sdk/12-full-control.ts
+  h_b98c004121ae66 1-74
+packages/coding-agent/examples/sdk/13-session-runtime.ts
+  h_b98c004121ae66 1-67
+packages/coding-agent/examples/sdk/14-codemode-mcp.ts
+  h_b98c004121ae66 1-61
+packages/coding-agent/examples/sdk/README.md
+  h_b98c004121ae66 1-141
+packages/coding-agent/examples/tsconfig.json
+  h_b98c004121ae66 1-214
+packages/coding-agent/package.json
+  h_b98c004121ae66 1-98
+packages/coding-agent/schemas/keybindings.schema.json
+  h_b98c004121ae66 1-393
+packages/coding-agent/schemas/mcp.schema.json
+  h_b98c004121ae66 1-306
+packages/coding-agent/schemas/models.schema.json
+  h_b98c004121ae66 1-1253
+packages/coding-agent/schemas/settings.schema.json
+  h_b98c004121ae66 1-824
+packages/coding-agent/schemas/theme.schema.json
+  h_b98c004121ae66 1-365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "043c8c05668e586b5c830a6ceda2179dd1c9f068",
+  "prompts": {},
+  "humans": {
+    "h_b98c004121ae66": {
+      "author": "gwbgwb <guanwenbo@jd.com>"
+    }
+  }
+}
