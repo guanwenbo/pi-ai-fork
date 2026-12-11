@@ -6,7 +6,7 @@
  */
 import type { AgentMessage, StreamFn, ThinkingLevel } from "@earendil-works/pi-agent-core";
 import type { RetryCallbacks, RetryPolicy } from "@earendil-works/pi-ai";
-import type { Model, Usage } from "@earendil-works/pi-ai/compat";
+import type { Api, Model, Usage } from "@earendil-works/pi-ai/compat";
 import { type ReadonlySessionManager, type SessionEntry } from "../session-manager.ts";
 import { type FileOperations } from "./utils.ts";
 export interface BranchSummaryResult {
@@ -89,7 +89,7 @@ export declare function collectEntriesForBranchSummary(session: ReadonlySessionM
  * @param entries - Entries in chronological order
  * @param tokenBudget - Maximum tokens to include (0 = no limit)
  */
-export declare function prepareBranchEntries(entries: SessionEntry[], tokenBudget?: number): BranchPreparation;
+export declare function prepareBranchEntries(entries: SessionEntry[], tokenBudget?: number, model?: Model<Api>): BranchPreparation;
 /**
  * Generate a summary of abandoned branch entries.
  *

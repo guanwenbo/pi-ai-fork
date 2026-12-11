@@ -1,3 +1,6 @@
+import { hostedSearchReplayProjection, validateHostedSearchMessages } from "../utils/hosted-search.js";
+import { asLocalRequestError, localRequestErrorDetails } from "../utils/local-request-error.js";
+import { withLocalRequestErrors } from "../utils/local-request-stream.js";
 import Anthropic, {} from "@anthropic-ai/sdk";
 import { ANTHROPIC_FEDERATION_RULE_ID_ENV, ANTHROPIC_IDENTITY_TOKEN_FILE_ENV, ANTHROPIC_ORGANIZATION_ID_ENV, ANTHROPIC_SERVICE_ACCOUNT_ID_ENV, ANTHROPIC_WORKSPACE_ID_ENV, } from "../env-api-keys.js";
 import { calculateCost } from "../models.js";
@@ -482,7 +485,11 @@ export const stream = (model, context, options) => {
             stopReason: "pending",
             timestamp: Date.now(),
         };
+        let preparingRequest = true;
         try {
+            const normalizedContext = resolveTranscript(context, getAnthropicCompat(model).supportsMidConvoSystemMessages);
+            validateHostedSearchMessages(normalizedContext.messages);
+            const currentTools = getCurrentTools(normalizedContext.messages);
             let client;
             let isOAuth;
             let usageModel = model;
@@ -531,6 +538,8 @@ export const stream = (model, context, options) => {
             // The thread request that produced the response; undefined when no `thread` was sent.
             let thread;
             for (;;) {
+                // Every attempt rebuilds the request, so a retry is preparing again.
+                preparingRequest = true;
                 options?.signal?.throwIfAborted();
                 const built = buildParams(model, normalizedContext, isOAuth, options, {
                     disablePreferredStrictTools,
@@ -546,6 +555,10 @@ export const stream = (model, context, options) => {
                 const prepared = threadSessionId !== undefined && options?.disableContinuation !== true
                     ? prepareThreadRequest(model, threadSessionId, params)
                     : undefined;
+                // Force serialization here so a body that cannot be encoded fails as a
+                // preparation error instead of surfacing as an opaque provider error.
+                JSON.stringify(params);
+                preparingRequest = false;
                 try {
                     const sent = prepared
                         ? await sendThreadRequest(prepared, params, send, output, options?.signal)
@@ -655,38 +668,83 @@ export const stream = (model, context, options) => {
                         });
                         stream.push({ type: "toolcall_start", contentIndex: output.content.length - 1, partial: output });
                     }
+                    // Hosted web search (PI-Desktop): server-side search blocks
+                    // are captured whole. The paired `server_tool_use` +
+                    // `web_search_tool_result` blocks round-trip verbatim via
+                    // the hostedSearch block so multi-turn conversations keep
+                    // their grounding (encrypted content included).
+                    else if (event.content_block.type === "server_tool_use") {
+                        output.content.push({
+                            type: "hostedSearch",
+                            phase: "server_tool_use",
+                            blockId: event.content_block.id,
+                            name: event.content_block.name,
+                            input: event.content_block.input,
+                        });
+                        openBlocks.set(event.index, {
+                            contentIndex: output.content.length - 1,
+                            arguments: new ToolCallArgumentsStream(),
+                        });
+                        stream.push({ type: "hosted_search_update", contentIndex: output.content.length - 1, partial: output });
+                    }
+                    else if (event.content_block.type === "web_search_tool_result" ||
+                        event.content_block.type === "web_search_tool_result_error") {
+                        const isError = event.content_block.type === "web_search_tool_result_error";
+                        output.content.push({
+                            type: "hostedSearch",
+                            phase: "web_search_tool_result",
+                            blockId: event.content_block.tool_use_id,
+                            isError,
+                            // The raw block is the replay payload; keep it verbatim.
+                            wire: event.content_block,
+                        });
+                        openBlocks.set(event.index, { contentIndex: output.content.length - 1 });
+                        stream.push({ type: "hosted_search_update", contentIndex: output.content.length - 1, partial: output });
+                    }
                 }
                 else if (event.type === "content_block_delta") {
                     const open = openBlock(event.index);
                     if (event.delta.type === "text_delta") {
                         if (open?.block.type === "text") {
-                            open.block.text += event.delta.text;
+                            open.block.text += event.delta.text ?? "";
                             stream.push({
                                 type: "text_delta",
                                 contentIndex: open.contentIndex,
-                                delta: event.delta.text,
+                                delta: event.delta.text ?? "",
                                 partial: output,
                             });
                         }
                     }
                     else if (event.delta.type === "thinking_delta") {
                         if (open?.block.type === "thinking") {
-                            open.block.thinking += event.delta.thinking;
+                            open.block.thinking += event.delta.thinking ?? "";
                             stream.push({
                                 type: "thinking_delta",
                                 contentIndex: open.contentIndex,
-                                delta: event.delta.thinking,
+                                delta: event.delta.thinking ?? "",
                                 partial: output,
                             });
                         }
                     }
                     else if (event.delta.type === "input_json_delta") {
                         if (open?.block.type === "toolCall" && open.arguments !== undefined) {
-                            open.block.arguments = open.arguments.append(event.delta.partial_json);
+                            open.block.arguments = open.arguments.append(event.delta.partial_json ?? "");
                             stream.push({
                                 type: "toolcall_delta",
                                 contentIndex: open.contentIndex,
-                                delta: event.delta.partial_json,
+                                delta: event.delta.partial_json ?? "",
+                                partial: output,
+                            });
+                        }
+                        // Hosted web search (PI-Desktop): server_tool_use input
+                        // (the query) streams as input_json_delta like any tool
+                        // call; accumulate it so the row can show the query live.
+                        else if (open?.block.type === "hostedSearch" && open.block.phase === "server_tool_use" &&
+                            open.arguments !== undefined) {
+                            open.block.input = open.arguments.append(event.delta.partial_json ?? "");
+                            stream.push({
+                                type: "hosted_search_update",
+                                contentIndex: open.contentIndex,
                                 partial: output,
                             });
                         }
@@ -694,7 +752,19 @@ export const stream = (model, context, options) => {
                     else if (event.delta.type === "signature_delta") {
                         if (open?.block.type === "thinking") {
                             open.block.thinkingSignature = open.block.thinkingSignature || "";
-                            open.block.thinkingSignature += event.delta.signature;
+                            open.block.thinkingSignature += event.delta.signature ?? "";
+                        }
+                    }
+                    // Hosted web search (PI-Desktop): citations arrive as deltas
+                    // on the text block that follows the search result. Collect
+                    // them on the message for the application to render.
+                    else if (event.delta.type === "citations_delta") {
+                        const citation = event.delta.citation;
+                        // Document citations are not hosted-search URL citations.
+                        if (citation && typeof citation === "object" && typeof citation.url === "string" && citation.url.length > 0 &&
+                            (citation.title === undefined || typeof citation.title === "string")) {
+                            output.hostedSearchCitations = output.hostedSearchCitations ?? [];
+                            output.hostedSearchCitations.push(citation);
                         }
                     }
                 }
@@ -808,7 +878,13 @@ export const stream = (model, context, options) => {
         }
         catch (error) {
             output.stopReason = options?.signal?.aborted ? "aborted" : "error";
-            output.errorMessage = error instanceof Error ? withCauseDetail(error) : JSON.stringify(error);
+            if (preparingRequest && !options?.signal?.aborted)
+                error = asLocalRequestError(error, "request-preparation");
+            const errorDetails = options?.signal?.aborted ? undefined : localRequestErrorDetails(error);
+            if (errorDetails)
+                output.errorDetails = errorDetails;
+            output.errorMessage = errorDetails?.message ??
+                (error instanceof Error ? withCauseDetail(error) : JSON.stringify(error));
             stream.push({ type: "error", reason: output.stopReason, error: output });
             stream.end();
         }
@@ -836,7 +912,7 @@ function mapThinkingLevelToEffort(model, level) {
             return "high";
     }
 }
-export const streamSimple = (model, context, options) => {
+export const streamSimple = (model, context, options) => withLocalRequestErrors(model, options, () => {
     if (!getAnthropicFederation(model, options?.apiKey, options?.headers, options?.env)) {
         assertRequestAuth(model.provider, options?.apiKey, options?.headers);
     }
@@ -870,7 +946,7 @@ export const streamSimple = (model, context, options) => {
         thinkingEnabled: true,
         thinkingBudgetTokens: Math.min(adjusted.thinkingBudget, Math.max(0, maxTokens - 1024)),
     });
-};
+});
 function isOAuthToken(apiKey) {
     return apiKey.includes("sk-ant-oat");
 }
@@ -1068,6 +1144,15 @@ function buildParams(model, context, isOAuthToken, options, flags) {
         if (tools.length > 0) {
             params.tools = convertToolDefinitions(tools, toolCacheControl);
         }
+    }
+    // Hosted web search (PI-Desktop): attach the server-side tool when the
+    // model record opts in. A hosted tool has no client execute; its blocks
+    // are extracted by the stream loop below and replayed by convertMessages.
+    if (model.webSearch === true) {
+        params.tools = [
+            ...(params.tools ?? []),
+            { type: "web_search_20250305", name: "web_search" },
+        ];
     }
     if (thinkingDisabled) {
         // No effort is sent, so the model default applies. Anthropic rejects `block_binding`
@@ -1273,6 +1358,15 @@ convertToolDefinitions) {
                         name: isOAuthToken ? toClaudeCodeName(block.name) : block.name,
                         input: block.arguments ?? {},
                     });
+                }
+                // Hosted web search (PI-Desktop): replay both halves of the
+                // pair in place, in their original order. `server_tool_use`
+                // carries the query; the result block carries the encrypted
+                // content Anthropic requires verbatim on later turns.
+                else if (block.type === "hostedSearch") {
+                    const projection = hostedSearchReplayProjection(block, { api: "anthropic-messages" });
+                    if (projection !== undefined)
+                        blocks.push(projection);
                 }
             }
             if (blocks.length === 0)

@@ -13,12 +13,17 @@ export const PI_GOOGLE_AI_ULTRA_CLIENT = {
 /**
  * How pi's requests identify it to providers: a detailed `User-Agent` with pi's version, and attribution to pi as a
  * CLI agent.
+ *
+ * PI-Desktop: 1.9 always attributes, dropping the preference gate 1.5 had. This
+ * app never opts a user's requests into pi attribution headers, so the gate is
+ * restored here and follows the analytics preference.
  */
-export function getClientIdentity() {
+export function getClientIdentity(settingsManager) {
+    const attribution = settingsManager?.getEnableAnalytics() === false ? null : PI_ATTRIBUTION;
     return {
         userAgent: "detailed",
         version: VERSION,
-        attribution: PI_ATTRIBUTION,
+        attribution,
     };
 }
 //# sourceMappingURL=client-identity.js.map

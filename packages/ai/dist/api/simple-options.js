@@ -13,7 +13,7 @@ const MIN_MAX_TOKENS = 1;
 export function clampMaxTokensToContext(model, context, maxTokens) {
     if (model.contextWindow <= 0)
         return Math.max(MIN_MAX_TOKENS, maxTokens);
-    const input = estimateContextTokens(context).tokens;
+    const input = estimateContextTokens(context, model).tokens;
     const margin = Math.max(CONTEXT_SAFETY_TOKENS, Math.ceil(input * CONTEXT_SAFETY_RATIO));
     let room = model.contextWindow - input - margin;
     if (room < MIN_OUTPUT_WITH_RATIO_MARGIN) {
@@ -45,6 +45,7 @@ export function buildBaseOptions(model, context, options, apiKey) {
         headers: options?.headers,
         identity: options?.identity,
         onPayload: options?.onPayload,
+        serviceTier: options?.serviceTier,
         onResponse: options?.onResponse,
         onProviderStreamEvent: options?.onProviderStreamEvent,
         timeoutMs: options?.timeoutMs,

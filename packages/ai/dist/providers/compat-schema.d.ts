@@ -74,6 +74,7 @@ export declare const OpenAICompletionsCompatSchema: import("@earendil-works/pi-s
     requiresToolsWithToolHistory?: boolean | undefined;
     requiresThinkingAsText?: boolean | undefined;
     requiresReasoningContentOnAssistantMessages?: boolean | undefined;
+    requiresNonEmptyReasoningReplay?: boolean | undefined;
     thinkingFormat?: "ant-ling" | "baseten" | "chat-template" | "deepseek" | "openai" | "openrouter" | "qwen" | "qwen-chat-template" | "string-thinking" | "together" | "zai" | undefined;
     chatTemplateKwargs?: Record<string, string | number | boolean | {
         $var: "thinking.budget" | "thinking.effort" | "thinking.enabled";
@@ -212,6 +213,7 @@ export declare const CompatSchemasByApi: {
         requiresToolsWithToolHistory?: boolean | undefined;
         requiresThinkingAsText?: boolean | undefined;
         requiresReasoningContentOnAssistantMessages?: boolean | undefined;
+    requiresNonEmptyReasoningReplay?: boolean | undefined;
         thinkingFormat?: "ant-ling" | "baseten" | "chat-template" | "deepseek" | "openai" | "openrouter" | "qwen" | "qwen-chat-template" | "string-thinking" | "together" | "zai" | undefined;
         chatTemplateKwargs?: Record<string, string | number | boolean | {
             $var: "thinking.budget" | "thinking.effort" | "thinking.enabled";
@@ -383,6 +385,7 @@ export declare const ProviderCompatSchema: import("@earendil-works/pi-schema").S
     requiresToolsWithToolHistory?: boolean | undefined;
     requiresThinkingAsText?: boolean | undefined;
     requiresReasoningContentOnAssistantMessages?: boolean | undefined;
+    requiresNonEmptyReasoningReplay?: boolean | undefined;
     thinkingFormat?: "ant-ling" | "baseten" | "chat-template" | "deepseek" | "openai" | "openrouter" | "qwen" | "qwen-chat-template" | "string-thinking" | "together" | "zai" | undefined;
     chatTemplateKwargs?: Record<string, string | number | boolean | {
         $var: "thinking.budget" | "thinking.effort" | "thinking.enabled";

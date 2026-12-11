@@ -232,12 +232,12 @@ Numbered list, as specific as the transcript allows.
 Tool calls involved, files touched, model behavior, anything else that helps a developer reproduce or locate the problem.
 
 Do not include file contents, secrets, or credentials from the transcript; refer to files by path only. Keep the report factual and concise.`;
-function selectMessages(messages, tokenBudget) {
+function selectMessages(messages, tokenBudget, model) {
     const selected = [];
     let tokens = 0;
     for (let index = messages.length - 1; index >= 0; index--) {
         const message = messages[index];
-        const next = estimateTokens(message);
+        const next = estimateTokens(message, model);
         if (selected.length > 0 && tokens + next > tokenBudget)
             break;
         selected.push(message);
@@ -249,7 +249,7 @@ function selectMessages(messages, tokenBudget) {
 export async function generateBugReportSummary(options) {
     const { model } = options;
     const contextWindow = model.contextWindow > 0 ? model.contextWindow : 128_000;
-    const messages = selectMessages(options.messages, Math.floor(contextWindow * 0.6));
+    const messages = selectMessages(options.messages, Math.floor(contextWindow * 0.6), model);
     const hint = options.hint?.trim();
     const prompt = [
         messages.length < options.messages.length

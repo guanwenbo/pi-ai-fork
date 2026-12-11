@@ -983,11 +983,9 @@ export function convertMessages(model, context, compat, options) {
             else if (reasoningReplay?.kind === "opaque") {
                 assistantMsg.reasoning_opaque = reasoningReplay.opaque;
             }
-            if (compat.requiresReasoningContentOnAssistantMessages &&
-                model.reasoning &&
-                assistantMsg.reasoning_content === undefined) {
-                assistantMsg.reasoning_content = "";
-            }
+            // The catalogue-model empty fill moved to the history-wide pass below,
+            // so empty-string (#223) and non-empty placeholder (strict relays)
+            // share one path.
             // Skip assistant messages that have no content and no tool calls.
             // Some providers require "either content or tool_calls, but not none".
             // Other providers also don't accept empty assistant messages.
@@ -996,8 +994,15 @@ export function convertMessages(model, context, compat, options) {
             const hasContent = content !== null &&
                 content !== undefined &&
                 (typeof content === "string" ? content.length > 0 : content.length > 0);
+            // Keep reasoning-only assistants (#296 retained thinking): map a minimal
+            // content stand-in so the already-set reasoning_* field still reaches the wire.
+            const hasReasoningReplay = OPENAI_COMPLETIONS_REASONING_FIELDS.some((field) => typeof assistantMsg[field] === "string" &&
+                assistantMsg[field].length > 0);
             if (!hasContent && !assistantMsg.tool_calls) {
-                continue;
+                if (!hasReasoningReplay) {
+                    continue;
+                }
+                assistantMsg.content = ".";
             }
             params.push(assistantMsg);
         }
@@ -1064,6 +1069,48 @@ export function convertMessages(model, context, compat, options) {
             continue;
         }
         lastRole = msg.role;
+    }
+    // DeepSeek-style endpoints reject a history in which only some assistant
+    // messages carry a reasoning field, while all-or-none is accepted. Prefer the
+    // field already present on the history (reasoning_content, reasoning_text, or
+    // reasoning). Relayed models outside the catalogue are often not flagged
+    // `reasoning`, so this pass covers them too (#223).
+    // Official DeepSeek accepts ""; relays that require a real echo set
+    // requiresNonEmptyReasoningReplay and receive a documented placeholder
+    // instead of a silent empty string (#296).
+    // The history can mix field names: a rebuilt row is stamped reasoning_content
+    // while a live row keeps the field the relay streamed. The newest row's field
+    // is the one the upstream speaks, so every row is normalized to it; filling
+    // it on a row whose real reasoning sat under another name put the placeholder
+    // where the model reads, and the model echoed it as its own reasoning (#1945).
+    // One field per row: relays reject a duplicate reasoning field.
+    const reasoningFields = ["reasoning_content", "reasoning_text", "reasoning"];
+    const realReasoningField = (m) => reasoningFields.find((field) => typeof m[field] === "string" &&
+        m[field].length > 0);
+    if (compat.requiresReasoningContentOnAssistantMessages) {
+        let activeField;
+        for (let index = params.length - 1; index >= 0 && !activeField; index--) {
+            if (params[index].role === "assistant") {
+                activeField = realReasoningField(params[index]);
+            }
+        }
+        if (!activeField && model.reasoning) {
+            activeField = "reasoning_content";
+        }
+        if (activeField) {
+            const fill = compat.requiresNonEmptyReasoningReplay
+                ? "[reasoning not retained for this turn]"
+                : "";
+            for (const m of params) {
+                if (m.role !== "assistant")
+                    continue;
+                const sourceField = realReasoningField(m);
+                const reasoning = sourceField ? m[sourceField] : fill;
+                for (const field of reasoningFields)
+                    delete m[field];
+                m[activeField] = reasoning;
+            }
+        }
     }
     return params;
 }
@@ -1240,6 +1287,9 @@ function detectCompat(model) {
         requiresToolsWithToolHistory: false,
         requiresThinkingAsText: false,
         requiresReasoningContentOnAssistantMessages: isDeepSeek,
+        // Relays that reject an empty reasoning echo must set this explicitly:
+        // no endpoint can be auto-detected as requiring a real one.
+        requiresNonEmptyReasoningReplay: undefined,
         thinkingFormat: isDeepSeek || isAntLing
             ? "deepseek"
             : isZai
@@ -1293,6 +1343,8 @@ function getCompat(model) {
         requiresThinkingAsText: model.compat.requiresThinkingAsText ?? detected.requiresThinkingAsText,
         requiresReasoningContentOnAssistantMessages: model.compat.requiresReasoningContentOnAssistantMessages ??
             detected.requiresReasoningContentOnAssistantMessages,
+        requiresNonEmptyReasoningReplay: model.compat.requiresNonEmptyReasoningReplay ??
+            detected.requiresNonEmptyReasoningReplay,
         thinkingFormat: model.compat.thinkingFormat === "ant-ling"
             ? "deepseek"
             : (model.compat.thinkingFormat ?? detected.thinkingFormat),

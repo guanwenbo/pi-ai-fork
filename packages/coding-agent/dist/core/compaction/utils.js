@@ -2,6 +2,7 @@
  * Shared utilities for compaction and branch summarization.
  */
 import { contentText } from "@earendil-works/pi-ai";
+import { hostedSearchReplayProjection } from "@earendil-works/pi-ai/utils/hosted-search";
 import { sliceHead } from "../tools/truncate.js";
 export function createFileOps() {
     return {
@@ -115,6 +116,7 @@ export function serializeConversation(messages) {
         }
         else if (msg.role === "assistant") {
             const toolCalls = [];
+            const hostedSearchParts = [];
             for (const block of msg.content) {
                 if (block.type === "toolCall") {
                     const args = block.arguments;
@@ -123,12 +125,22 @@ export function serializeConversation(messages) {
                         .join(", ");
                     toolCalls.push(`${block.name}(${argsStr})`);
                 }
+                else if (block.type === "hostedSearch") {
+                    // Keep the hosted search replay buffer explicit: the projection is the raw wire block, never a toolCall.
+                    const projection = hostedSearchReplayProjection(block);
+                    if (projection !== undefined) {
+                        hostedSearchParts.push(JSON.stringify(projection));
+                    }
+                }
             }
             if (msg.content.some((block) => block.type === "text")) {
                 parts.push(`[Assistant]: ${contentText(msg.content)}`);
             }
             if (toolCalls.length > 0) {
                 parts.push(`[Assistant tool calls]: ${toolCalls.join("; ")}`);
+            }
+            if (hostedSearchParts.length > 0) {
+                parts.push(`[Assistant hosted search]: ${hostedSearchParts.join("\n")}`);
             }
         }
         else if (msg.role === "toolResult") {

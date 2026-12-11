@@ -99,7 +99,7 @@ function getMessageFromEntry(entry, edit) {
  * @param entries - Entries in chronological order
  * @param tokenBudget - Maximum tokens to include (0 = no limit)
  */
-export function prepareBranchEntries(entries, tokenBudget = 0) {
+export function prepareBranchEntries(entries, tokenBudget = 0, model) {
     const messages = [];
     const fileOps = createFileOps();
     let totalTokens = 0;
@@ -135,7 +135,7 @@ export function prepareBranchEntries(entries, tokenBudget = 0) {
             continue;
         // Extract file ops from assistant messages (tool calls)
         extractFileOpsFromMessage(message, fileOps);
-        const tokens = estimateTokens(message);
+        const tokens = estimateTokens(message, model);
         // Check budget before adding
         if (tokenBudget > 0 && totalTokens + tokens > tokenBudget) {
             // If this is a summary entry, try to fit it anyway as it's important context
@@ -199,7 +199,7 @@ export async function generateBranchSummary(entries, options) {
     // Token budget = context window minus reserved space for prompt + response
     const contextWindow = model.contextWindow || 128000;
     const tokenBudget = contextWindow - reserveTokens;
-    const { messages, fileOps } = prepareBranchEntries(entries, tokenBudget);
+    const { messages, fileOps } = prepareBranchEntries(entries, tokenBudget, model);
     if (messages.length === 0) {
         return { summary: "No content to summarize" };
     }

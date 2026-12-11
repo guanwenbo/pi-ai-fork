@@ -79,10 +79,10 @@ function withoutDeletedHeaders(headers) {
         ? Object.fromEntries(Object.entries(headers).filter((entry) => entry[1] !== null))
         : undefined;
 }
-function estimateMessagesTokens(messages) {
+function estimateMessagesTokens(messages, model) {
     let tokens = 0;
     for (const message of messages) {
-        tokens += estimateTokens(message);
+        tokens += estimateTokens(message, model);
     }
     return tokens;
 }
@@ -490,7 +490,7 @@ export class AgentSession {
     _exceedsCompactionThreshold(model, projection) {
         if (model.contextWindow <= 0)
             return false;
-        return shouldCompact(estimateProjectedContextTokens(projection, this.sessionManager.getBranch()).tokens, model.contextWindow, this.settingsManager.getCompactionSettings(this.model));
+        return shouldCompact(estimateProjectedContextTokens(projection, this.sessionManager.getBranch(), model).tokens, model.contextWindow, this.settingsManager.getCompactionSettings(this.model));
     }
     async _compactBeforeNextAssistantResponse(context) {
         const projection = this.sessionManager.buildSessionProjection();
@@ -662,7 +662,7 @@ export class AgentSession {
                     entryId = manager.appendContextEdit(draft.targetId, draft.replacement);
                     break;
                 case "compaction": {
-                    const tokensBefore = estimateProjectedContextTokens(manager.buildSessionProjection(), manager.getBranch()).tokens;
+                    const tokensBefore = estimateProjectedContextTokens(manager.buildSessionProjection(), manager.getBranch(), this.model ?? undefined).tokens;
                     entryId = manager.appendCompaction(draft.summary, draft.firstKeptEntryId, tokensBefore, draft.details, true, draft.usage);
                     break;
                 }
@@ -2387,7 +2387,7 @@ export class AgentSession {
             }
             const settings = this.settingsManager.getCompactionSettings(model);
             const pathEntries = this.sessionManager.getBranch();
-            const preparation = prepareCompaction(pathEntries, settings);
+            const preparation = prepareCompaction(pathEntries, settings, model);
             if (!preparation) {
                 // Check why we can't compact
                 const lastEntry = pathEntries[pathEntries.length - 1];
@@ -2444,7 +2444,7 @@ export class AgentSession {
             this.sessionManager.appendCompaction(summary, firstKeptEntryId, tokensBefore, details, fromExtension, usage);
             const newEntries = this.sessionManager.getEntries();
             this._refreshFinalizedContext();
-            const estimatedTokensAfter = estimateMessagesTokens(this.sessionManager.buildSessionProjection().messages);
+            const estimatedTokensAfter = estimateMessagesTokens(this.sessionManager.buildSessionProjection().messages, model);
             // Get the saved compaction entry for the extension event
             const savedCompactionEntry = newEntries.find((e) => e.type === "compaction" && e.summary === summary);
             if (this._extensionRunner && savedCompactionEntry) {
@@ -2627,11 +2627,11 @@ export class AgentSession {
         const hasContextEdits = projection.entries.some((entry) => entry.sourceEntry.type === "context_edit");
         const directContextTokens = assistantMessage.usage ? calculateContextTokens(assistantMessage.usage) : 0;
         if (hasContextEdits) {
-            contextTokens = estimateProjectedContextTokens(projection, branch).tokens;
+            contextTokens = estimateProjectedContextTokens(projection, branch, this.model ?? undefined).tokens;
         }
         else if (assistantMessage.stopReason === "error" || directContextTokens === 0) {
             const messages = this.agent.state.messages;
-            const estimate = estimateContextTokens(messages);
+            const estimate = estimateContextTokens(messages, this.model ?? undefined);
             // Without provider usage, estimate.tokens is the pure message-size estimate.
             // Only usage-backed estimates need the stale pre-compaction check.
             if (estimate.lastUsageIndex !== null) {
@@ -2677,7 +2677,7 @@ export class AgentSession {
                 return false;
             }
             const pathEntries = this.sessionManager.getBranch();
-            const preparation = prepareCompaction(pathEntries, settings);
+            const preparation = prepareCompaction(pathEntries, settings, model);
             if (!preparation) {
                 return false;
             }
@@ -2733,7 +2733,7 @@ export class AgentSession {
             this.sessionManager.appendCompaction(summary, firstKeptEntryId, tokensBefore, details, fromExtension, usage);
             const newEntries = this.sessionManager.getEntries();
             this._refreshFinalizedContext();
-            const estimatedTokensAfter = estimateMessagesTokens(this.sessionManager.buildSessionProjection().messages);
+            const estimatedTokensAfter = estimateMessagesTokens(this.sessionManager.buildSessionProjection().messages, model);
             // Get the saved compaction entry for the extension event
             const savedCompactionEntry = newEntries.find((e) => e.type === "compaction" && e.summary === summary);
             if (this._extensionRunner && savedCompactionEntry) {
@@ -3671,7 +3671,7 @@ export class AgentSession {
             if (!hasPostCompactionUsage)
                 return { tokens: null, contextWindow, percent: null };
         }
-        const estimate = estimateProjectedContextTokens(projection, branch);
+        const estimate = estimateProjectedContextTokens(projection, branch, model);
         const percent = (estimate.tokens / contextWindow) * 100;
         return {
             tokens: estimate.tokens,

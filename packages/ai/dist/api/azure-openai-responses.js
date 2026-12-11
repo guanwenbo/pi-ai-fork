@@ -1,3 +1,5 @@
+import { asLocalRequestError, localRequestErrorDetails } from "../utils/local-request-error.js";
+import { withLocalRequestErrors } from "../utils/local-request-stream.js";
 import { AzureOpenAI } from "openai";
 import { clampThinkingLevel } from "../models.js";
 import { formatProviderError, normalizeProviderError } from "../utils/error-body.js";
@@ -22,10 +24,8 @@ function formatAzureOpenAIError(error) {
  */
 export const stream = (model, context, options) => {
     const stream = new AssistantMessageEventStream();
-    const normalizedContext = resolveTranscript(context, model.compat?.supportsMidConvoSystemMessages);
     // Start async processing
     (async () => {
-        const deploymentName = resolveDeploymentName(model, options);
         const output = {
             role: "assistant",
             content: [],
@@ -43,7 +43,10 @@ export const stream = (model, context, options) => {
             stopReason: "pending",
             timestamp: Date.now(),
         };
+        let preparingRequest = true;
         try {
+            const normalizedContext = resolveTranscript(context, model.compat?.supportsMidConvoSystemMessages);
+            const deploymentName = resolveDeploymentName(model, options);
             // Create Azure OpenAI client
             const apiKey = options?.apiKey;
             if (!apiKey) {
@@ -61,6 +64,8 @@ export const stream = (model, context, options) => {
                 ...(options?.timeoutMs !== undefined ? { timeout: options.timeoutMs } : {}),
                 maxRetries: 0,
             };
+            JSON.stringify(params);
+            preparingRequest = false;
             const { data: openaiStream, response } = await retryProviderRequest(() => client.responses.create(params, requestOptions).withResponse(), {
                 maxRetries: options?.maxRetries,
                 maxRetryDelayMs: options?.maxRetryDelayMs,
@@ -86,15 +91,20 @@ export const stream = (model, context, options) => {
             stream.end();
         }
         catch (error) {
+            if (preparingRequest && !options?.signal?.aborted)
+                error = asLocalRequestError(error, "request-preparation");
+            const errorDetails = options?.signal?.aborted ? undefined : localRequestErrorDetails(error);
+            if (errorDetails)
+                output.errorDetails = errorDetails;
             output.stopReason = options?.signal?.aborted ? "aborted" : "error";
-            output.errorMessage = formatAzureOpenAIError(error);
+            output.errorMessage = errorDetails?.message ?? formatAzureOpenAIError(error);
             stream.push({ type: "error", reason: output.stopReason, error: output });
             stream.end();
         }
     })();
     return stream;
 };
-export const streamSimple = (model, context, options) => {
+export const streamSimple = (model, context, options) => withLocalRequestErrors(model, options, () => {
     const apiKey = options?.apiKey;
     if (!apiKey) {
         throw new Error(`No API key for provider: ${model.provider}`);
@@ -109,7 +119,7 @@ export const streamSimple = (model, context, options) => {
         ...base,
         reasoningEffort,
     });
-};
+});
 function createClient(model, apiKey, options) {
     const headers = { ...getIdentityHeaders(model, options?.identity), ...model.headers };
     if (options?.headers) {
@@ -153,6 +163,10 @@ function buildParams(model, context, options, deploymentName, grammarToolInputPr
     }
     if (requestTools.length > 0)
         params.tools = requestTools;
+    // Hosted web search (PI-Desktop): attach the server-side tool when the model record opts in.
+    if (model.webSearch === true) {
+        params.tools = [...(params.tools ?? []), { type: "web_search" }];
+    }
     if (options?.toolChoice !== undefined) {
         params.tool_choice = options.toolChoice;
     }
@@ -173,6 +187,10 @@ function buildParams(model, context, options, deploymentName, grammarToolInputPr
                 effort: (model.thinkingLevelMap?.off ?? "none"),
             };
         }
+    }
+    // Hosted search sources are opt-in and share the include array with reasoning metadata.
+    if (model.webSearch === true) {
+        params.include = [...new Set([...(params.include ?? []), "web_search_call.action.sources"])];
     }
     // Last so model and request sampling parameters override named request fields.
     const samplingParams = resolveSamplingParams(model, reasoningEffort ?? "off", options?.samplingParams);

@@ -27,10 +27,9 @@ export async function normalizeToolResultImages(content, options) {
             resizeOptions: options?.resizeOptions,
         });
         if (!processed.ok) {
-            // Unlike `read`, keep the original block. The tool already produced this image and the
-            // failure may just be an unavailable image backend, so passing it through preserves the
-            // behavior tools have today instead of silently deleting their output.
-            normalized.push(block);
+            // A failed resize must not leave an unprocessable image in persistent history.
+            normalized.push({ type: "text", text: processed.message });
+            changed = true;
             continue;
         }
         if (processed.data === block.data && processed.mimeType === block.mimeType && processed.hints.length === 0) {

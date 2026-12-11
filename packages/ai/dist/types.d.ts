@@ -260,6 +260,8 @@ export interface SimpleStreamOptions extends StreamOptions {
     };
     /** Custom token budgets for thinking levels (token-based providers only) */
     thinkingBudgets?: ThinkingBudgets;
+    /** OpenAI Responses service tier; adapters without the field ignore it. */
+    serviceTier?: "auto" | "default" | "flex" | "scale" | "priority";
 }
 export type StreamFunction<TApi extends Api = Api, TOptions extends StreamOptions = StreamOptions> = (model: Model<TApi>, context: TranscriptContext, options?: TOptions) => AssistantMessageEventStream;
 export type ImagesFunction<TOptions extends ImagesOptions = ImagesOptions> = (model: ImageModel<ImageApi>, context: ImagesContext, options?: TOptions) => Promise<AssistantImages>;
@@ -302,6 +304,30 @@ export interface ToolCall {
      */
     argumentsError?: string;
 }
+export interface HostedSearchCitation {
+    url: string;
+    title?: string;
+}
+export type HostedSearchContent = {
+    type: "hostedSearch";
+    phase: "server_tool_use";
+    blockId: string;
+    name: string;
+    input: JsonObject;
+} | {
+    type: "hostedSearch";
+    phase: "web_search_tool_result";
+    blockId: string;
+    isError?: boolean;
+    wire: JsonObject;
+} | {
+    type: "hostedSearch";
+    phase: "web_search_call";
+    blockId: string;
+    status?: string;
+    /** Legacy records without wire replay the minimal completed search item. */
+    wire?: JsonObject;
+};
 export interface Usage {
     input: number;
     output: number;
@@ -400,7 +426,7 @@ export interface UserMessage {
 }
 export interface AssistantMessage {
     role: "assistant";
-    content: (TextContent | ThinkingContent | ToolCall)[];
+    content: (TextContent | ThinkingContent | ToolCall | HostedSearchContent)[];
     api: Api;
     provider: ProviderId;
     model: string;
@@ -415,6 +441,8 @@ export interface AssistantMessage {
     stopReason: StopReason;
     deferred?: DeferredHandle;
     errorMessage?: string;
+    errorDetails?: import("./utils/local-request-error.ts").LocalRequestErrorDetails;
+    hostedSearchCitations?: HostedSearchCitation[];
     rawStopReason?: string;
     /**
      * Provider indication of whether the model explicitly ended its turn.
@@ -659,6 +687,10 @@ export type AssistantMessageEvent = {
     toolCall: ToolCall;
     partial: AssistantMessage;
 } | {
+    type: "hosted_search_update";
+    contentIndex: number;
+    partial: AssistantMessage;
+} | {
     type: "done";
     reason: Extract<StopReason, "stop" | "length" | "toolUse" | "deferred">;
     message: AssistantMessage;
@@ -697,6 +729,8 @@ export interface Model<TApi extends Api> extends BaseModel<TApi> {
      */
     type?: "chat";
     reasoning: boolean;
+    /** Opt in to hosted search on the existing Anthropic/Responses adapters. */
+    webSearch?: boolean;
     /**
      * Maps pi thinking levels to provider/model-specific values.
      * Missing keys use provider defaults. null marks a level as unsupported.

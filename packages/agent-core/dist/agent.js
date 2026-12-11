@@ -1,3 +1,4 @@
+import { localRequestErrorDetails } from "@earendil-works/pi-ai";
 import { createInitialSystemMessage, getCurrentSystemMessage, getCurrentSystemPrompt, toToolDeclaration, } from "@earendil-works/pi-ai";
 import { runAgentLoop, runAgentLoopContinue } from "./agent-loop.js";
 import { getDefaultStreamFn } from "./stream-fn.js";
@@ -366,6 +367,7 @@ export class Agent {
         }
     }
     async handleRunFailure(error, aborted) {
+        const errorDetails = aborted ? undefined : localRequestErrorDetails(error);
         const failureMessage = {
             role: "assistant",
             content: [{ type: "text", text: "" }],
@@ -374,7 +376,8 @@ export class Agent {
             model: this._state.model.id,
             usage: EMPTY_USAGE,
             stopReason: aborted ? "aborted" : "error",
-            errorMessage: error instanceof Error ? error.message : String(error),
+            errorMessage: errorDetails?.message ?? (error instanceof Error ? error.message : String(error)),
+            ...(errorDetails ? { errorDetails } : {}),
             timestamp: Date.now(),
         };
         await this.processEvents({ type: "message_start", message: failureMessage });

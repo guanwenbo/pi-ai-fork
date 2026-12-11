@@ -1,3 +1,4 @@
+import { hostedSearchReplayProjection, validateHostedSearchMessages } from "../utils/hosted-search.js";
 import { calculateCost } from "../models.js";
 import { appendAssistantMessageDiagnostic } from "../utils/diagnostics.js";
 import { shortHash } from "../utils/hash.js";
@@ -100,6 +101,7 @@ export function prepareResponsesPrompt(model, context, allowedToolCallProviders,
 }
 function renderResponsesTranscript(model, context, allowedToolCallProviders, options) {
     const normalizedContext = resolveTranscript(context, options?.supportsMidConvoSystemMessages);
+    validateHostedSearchMessages(normalizedContext.messages);
     const messages = [];
     const normalizeIdPart = (part) => {
         const sanitized = part.replace(/[^a-zA-Z0-9_-]/g, "_");
@@ -277,6 +279,13 @@ function renderResponsesTranscript(model, context, allowedToolCallProviders, opt
                         id: msgId,
                         phase: parsedSignature?.phase,
                     });
+                }
+                // Hosted web search (PI-Desktop): replay the search item in
+                // place so follow-up turns keep the search state.
+                else if (block.type === "hostedSearch") {
+                    const projection = hostedSearchReplayProjection(block, { api: "openai-responses", isSameModel });
+                    if (projection !== undefined)
+                        output.push(projection);
                 }
                 else if (block.type === "toolCall") {
                     const toolCall = block;
@@ -484,6 +493,28 @@ export async function processResponsesStream(openaiStream, output, stream, model
             stream.push({ type: "toolcall_start", contentIndex: slot.contentIndex, partial: output });
             return slot;
         }
+        // Hosted web search (PI-Desktop): a server-side search call. The raw
+        // item is kept whole; `response.web_search_call.*` status events and
+        // the done item update the same slot. Replay pushes the item back as
+        // an output item so multi-turn search state survives.
+        if (item.type === "web_search_call") {
+            const block = {
+                type: "hostedSearch",
+                phase: "web_search_call",
+                blockId: item.id,
+                status: item.status ?? "in_progress",
+                wire: item,
+            };
+            output.content.push(block);
+            const slot = {
+                type: "hostedSearch",
+                block,
+                contentIndex: output.content.length - 1,
+            };
+            outputSlots.set(outputIndex, slot);
+            stream.push({ type: "hosted_search_update", contentIndex: slot.contentIndex, partial: output });
+            return slot;
+        }
         return undefined;
     };
     const getOrCreateSlot = (outputIndex, item) => {
@@ -566,11 +597,11 @@ export async function processResponsesStream(openaiStream, output, stream, model
             const slot = getSlot(event.output_index, "thinking");
             if (!slot)
                 continue;
-            slot.block.thinking += event.delta;
+            slot.block.thinking += event.delta ?? "";
             stream.push({
                 type: "thinking_delta",
                 contentIndex: slot.contentIndex,
-                delta: event.delta,
+                delta: event.delta ?? "",
                 partial: output,
             });
         }
@@ -590,11 +621,11 @@ export async function processResponsesStream(openaiStream, output, stream, model
             const slot = getSlot(event.output_index, "thinking");
             if (!slot)
                 continue;
-            slot.block.thinking += event.delta;
+            slot.block.thinking += event.delta ?? "";
             stream.push({
                 type: "thinking_delta",
                 contentIndex: slot.contentIndex,
-                delta: event.delta,
+                delta: event.delta ?? "",
                 partial: output,
             });
         }
@@ -602,23 +633,44 @@ export async function processResponsesStream(openaiStream, output, stream, model
             const slot = getSlot(event.output_index, "text");
             if (!slot)
                 continue;
-            slot.block.text += event.delta;
+            slot.block.text += event.delta ?? "";
             stream.push({
                 type: "text_delta",
                 contentIndex: slot.contentIndex,
-                delta: event.delta,
+                delta: event.delta ?? "",
                 partial: output,
             });
+        }
+        // Hosted web search (PI-Desktop): citation annotations arrive while
+        // the text streams. They are collected on the output message so the
+        // application can render sources without parsing text offsets.
+        else if (event.type === "response.output_text.annotation.added") {
+            const annotation = event.annotation;
+            if (annotation?.type === "url_citation" && typeof annotation.url === "string") {
+                output.hostedSearchCitations = output.hostedSearchCitations ?? [];
+                output.hostedSearchCitations.push({
+                    url: annotation.url,
+                    title: typeof annotation.title === "string" ? annotation.title : undefined,
+                });
+            }
+        }
+        // Hosted web search status transitions (`response.web_search_call.in_progress`
+        // / `.completed` / `.failed`); the payload mirrors the item.
+        else if (typeof event.type === "string" && event.type.startsWith("response.web_search_call.")) {
+            const item = event.item ?? event.output_item;
+            if (item && typeof item === "object" && item.type === "web_search_call") {
+                getOrCreateSlot(event.output_index, item);
+            }
         }
         else if (event.type === "response.refusal.delta") {
             const slot = getSlot(event.output_index, "text");
             if (!slot)
                 continue;
-            slot.block.text += event.delta;
+            slot.block.text += event.delta ?? "";
             stream.push({
                 type: "text_delta",
                 contentIndex: slot.contentIndex,
-                delta: event.delta,
+                delta: event.delta ?? "",
                 partial: output,
             });
         }
@@ -626,8 +678,8 @@ export async function processResponsesStream(openaiStream, output, stream, model
             const slot = getSlot(event.output_index, "toolCall");
             if (slot?.input.kind !== "json")
                 continue;
-            slot.block.arguments = slot.input.arguments.append(event.delta);
-            pushToolCallDelta(slot, event.delta);
+            slot.block.arguments = slot.input.arguments.append(event.delta ?? "");
+            pushToolCallDelta(slot, event.delta ?? "");
         }
         else if (event.type === "response.function_call_arguments.done") {
             const slot = getSlot(event.output_index, "toolCall");
@@ -707,9 +759,25 @@ export async function processResponsesStream(openaiStream, output, stream, model
                 });
                 outputSlots.delete(event.output_index);
             }
+            // Hosted web search (PI-Desktop): finalize the slot with the
+            // done item so replay carries the server's final representation.
+            else if (item.type === "web_search_call" && slot?.type === "hostedSearch") {
+                slot.block.status = item.status ?? slot.block.status;
+                slot.block.wire = item;
+                stream.push({
+                    type: "hosted_search_update",
+                    contentIndex: slot.contentIndex,
+                    partial: output,
+                });
+                outputSlots.delete(event.output_index);
+            }
         }
         else if (event.type === "response.completed" || event.type === "response.incomplete") {
             finalizeResponse(event.response);
+            // The response is fully delivered: stop consuming the stream so the
+            // request does not hang when the server (or a reverse proxy) never
+            // closes the connection after the terminal event.
+            break;
         }
         else if (event.type === "error") {
             throw new Error(`Error Code ${event.code}: ${event.message}` || "Unknown error");

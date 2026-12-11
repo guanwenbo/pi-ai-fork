@@ -21,5 +21,7 @@ export { contentText, getSystemMessageText, renderSystemMessageUpdate } from "./
 export * from "./utils/transcript.js";
 export { uuidv7 } from "./utils/uuid.js";
 export * from "./utils/validation.js";
+export { LocalRequestError, localRequestErrorDetails } from "./utils/local-request-error.js";
+export * from "./utils/hosted-search.js";
 export { PI_AI_VERSION } from "./utils/version.js";
 //# sourceMappingURL=index.js.map

@@ -630,6 +630,9 @@ function toChatMessages(messages, supportsImages) {
                     }
                     continue;
                 }
+                // Mistral 不回放托管搜索；只把真正的客户端工具调用转换为 function。
+                if (block.type !== "toolCall")
+                    continue;
                 toolCalls.push({
                     id: block.id,
                     type: "function",

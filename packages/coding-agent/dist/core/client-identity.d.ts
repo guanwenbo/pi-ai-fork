@@ -11,5 +11,7 @@ export declare const PI_GOOGLE_AI_ULTRA_CLIENT: GoogleAiUltraClient;
  * How pi's requests identify it to providers: a detailed `User-Agent` with pi's version, and attribution to pi as a
  * CLI agent.
  */
-export declare function getClientIdentity(): ClientIdentity;
+export declare function getClientIdentity(settingsManager?: {
+    getEnableAnalytics(): boolean;
+}): ClientIdentity;
 //# sourceMappingURL=client-identity.d.ts.map

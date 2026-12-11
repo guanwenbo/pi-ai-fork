@@ -430,6 +430,11 @@ function buildRequestBody(model, context, options, cacheSessionId, grammarToolIn
     }
     if (requestTools.length > 0)
         body.tools = requestTools;
+    // Hosted web search (PI-Desktop): attach the server-side Responses tool only when opted in.
+    if (model.webSearch === true) {
+        body.tools = [...(body.tools ?? []), { type: "web_search" }];
+        body.include = [...new Set([...body.include, "web_search_call.action.sources"])];
+    }
     if (options?.reasoningEffort !== undefined) {
         const effort = requestEffortBaseline ?? resolveReasoningEffort(model, options.reasoningEffort);
         if (effort !== null) {

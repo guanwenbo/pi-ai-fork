@@ -36,5 +36,8 @@ export { contentText, getSystemMessageText, renderSystemMessageUpdate } from "./
 export * from "./utils/transcript.ts";
 export { uuidv7 } from "./utils/uuid.ts";
 export * from "./utils/validation.ts";
+export { LocalRequestError, localRequestErrorDetails } from "./utils/local-request-error.ts";
+export type { LocalRequestErrorDetails, LocalRequestErrorPhase } from "./utils/local-request-error.ts";
+export * from "./utils/hosted-search.ts";
 export { PI_AI_VERSION } from "./utils/version.ts";
 //# sourceMappingURL=index.d.ts.map

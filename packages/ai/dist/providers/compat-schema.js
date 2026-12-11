@@ -114,6 +114,9 @@ function optionalPromptCacheKeyMode(options) {
     return opt(union([stringLiteral("auto"), stringLiteral("enabled"), stringLiteral("disabled")], options));
 }
 const OpenAICompletionsCompatProperties = {
+    requiresNonEmptyReasoningReplay: opt(bool({
+        description: "Whether assistant replay without reasoning requires a non-empty placeholder. Explicit endpoint opt-in only.",
+    })),
     supportsStore: opt(bool({
         description: "Whether the provider supports the store field. Default: auto-detected from URL.",
     })),

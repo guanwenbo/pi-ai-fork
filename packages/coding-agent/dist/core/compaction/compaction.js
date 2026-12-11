@@ -4,8 +4,10 @@
  * Pure functions for compaction logic. The session manager handles I/O,
  * and after compaction the session is reloaded.
  */
-import { contentText, getCurrentSystemMessage, normalizeContext, retryAssistantCall, uuidv7, } from "@earendil-works/pi-ai";
+import { contentText, getCurrentSystemMessage, LocalRequestError, normalizeContext, retryAssistantCall, uuidv7, } from "@earendil-works/pi-ai";
 import { completeSimple } from "@earendil-works/pi-ai/compat";
+import { estimateMessageTokens, getLastAssistantUsageInfo } from "@earendil-works/pi-ai/utils/estimate";
+import { validateHostedSearchMessages } from "@earendil-works/pi-ai/utils/hosted-search";
 import { convertToLlm } from "../messages.js";
 import { buildSessionProjection, sessionEntryToContextMessages, } from "../session-manager.js";
 import { combineUsage } from "../usage-totals.js";
@@ -95,24 +97,19 @@ export function getLastAssistantUsage(entries) {
     }
     return undefined;
 }
-function getLastAssistantUsageInfo(messages) {
-    for (let i = messages.length - 1; i >= 0; i--) {
-        const usage = getAssistantUsage(messages[i]);
-        if (usage)
-            return { usage, index: i };
-    }
-    return undefined;
-}
 /**
  * Estimate context tokens from messages, using the last assistant usage when available.
  * If there are messages after the last usage, estimate their tokens with estimateTokens.
+ * Provider-role estimation is delegated to pi-ai so hosted search replay projections and
+ * the prefix-timestamp usage anchor stay consistent with the provider request path.
  */
-export function estimateContextTokens(messages) {
+export function estimateContextTokens(messages, model) {
+    validateHostedSearchMessages(messages);
     const usageInfo = getLastAssistantUsageInfo(messages);
     if (!usageInfo) {
         let estimated = 0;
         for (const message of messages) {
-            estimated += estimateTokens(message);
+            estimated += estimateTokens(message, model);
         }
         return {
             tokens: estimated,
@@ -124,7 +121,7 @@ export function estimateContextTokens(messages) {
     const usageTokens = calculateContextTokens(usageInfo.usage);
     let trailingTokens = 0;
     for (let i = usageInfo.index + 1; i < messages.length; i++) {
-        trailingTokens += estimateTokens(messages[i]);
+        trailingTokens += estimateTokens(messages[i], model);
     }
     return {
         tokens: usageTokens + trailingTokens,
@@ -134,8 +131,8 @@ export function estimateContextTokens(messages) {
     };
 }
 /** Estimate projected context without trusting usage captured before a later edit or compaction. */
-export function estimateProjectedContextTokens(projection, branchEntries) {
-    const estimate = estimateContextTokens(projection.messages);
+export function estimateProjectedContextTokens(projection, branchEntries, model) {
+    const estimate = estimateContextTokens(projection.messages, model);
     if (estimate.lastUsageIndex !== null) {
         let projectedMessageIndex = 0;
         let usageEntryId;
@@ -160,10 +157,10 @@ export function estimateProjectedContextTokens(projection, branchEntries) {
             return estimate;
     }
     const currentSystem = getCurrentSystemMessage(projection.messages);
-    let tokens = currentSystem ? estimateTokens(currentSystem) : 0;
+    let tokens = currentSystem ? estimateTokens(currentSystem, model) : 0;
     for (const message of projection.messages) {
         if (message.role !== "system")
-            tokens += estimateTokens(message);
+            tokens += estimateTokens(message, model);
     }
     return { tokens, usageTokens: 0, trailingTokens: tokens, lastUsageIndex: null };
 }
@@ -198,43 +195,15 @@ function estimateTextAndImageContentChars(content) {
  * Estimate token count for a message using chars/4 heuristic.
  * This is conservative (overestimates tokens).
  */
-export function estimateTokens(message) {
+export function estimateTokens(message, model) {
     let chars = 0;
     switch (message.role) {
-        case "system": {
-            const system = message;
-            chars = estimateTextAndImageContentChars(system.content);
-            if (system.sections) {
-                for (const section of Object.values(system.sections)) {
-                    if (section)
-                        chars += section.length;
-                }
-            }
-            if (system.toolsAdded)
-                chars += JSON.stringify(system.toolsAdded).length;
-            return Math.ceil(chars / 4);
-        }
-        case "user": {
-            chars = estimateTextAndImageContentChars(message.content);
-            return Math.ceil(chars / 4);
-        }
-        case "assistant": {
-            const assistant = message;
-            for (const block of assistant.content) {
-                if (block.type === "text") {
-                    chars += block.text.length;
-                }
-                else if (block.type === "thinking") {
-                    chars += block.thinking.length;
-                }
-                else if (block.type === "toolCall") {
-                    chars += block.name.length + JSON.stringify(block.arguments).length;
-                }
-            }
-            return Math.ceil(chars / 4);
-        }
-        case "custom":
-        case "toolResult": {
+        case "system":
+        case "user":
+        case "assistant":
+        case "toolResult":
+            return estimateMessageTokens(message, model);
+        case "custom": {
             chars = estimateTextAndImageContentChars(message.content);
             return Math.ceil(chars / 4);
         }
@@ -251,7 +220,7 @@ export function estimateTokens(message) {
             return Math.ceil(chars / 4);
         }
     }
-    return 0;
+    throw new LocalRequestError("context-validation");
 }
 function isCutPointMessage(message) {
     switch (message.role) {
@@ -334,7 +303,7 @@ export function findTurnStartIndex(entries, entryIndex, startIndex) {
  *
  * Only considers entries between `startIndex` and `endIndex` (exclusive).
  */
-export function findCutPoint(entries, startIndex, endIndex, keepRecentTokens) {
+export function findCutPoint(entries, startIndex, endIndex, keepRecentTokens, model) {
     const cutPoints = findValidCutPoints(entries, startIndex, endIndex);
     if (cutPoints.length === 0) {
         return { firstKeptEntryIndex: startIndex, turnStartIndex: -1, isSplitTurn: false };
@@ -344,7 +313,7 @@ export function findCutPoint(entries, startIndex, endIndex, keepRecentTokens) {
     let cutIndex = cutPoints[0]; // Default: keep from first message (not header)
     for (let i = endIndex - 1; i >= startIndex; i--) {
         const entry = entries[i];
-        const messageTokens = sessionEntryToContextMessages(entry).reduce((sum, message) => sum + estimateTokens(message), 0);
+        const messageTokens = sessionEntryToContextMessages(entry).reduce((sum, message) => sum + estimateTokens(message, model), 0);
         if (messageTokens === 0)
             continue;
         accumulatedTokens += messageTokens;
@@ -555,7 +524,7 @@ function findProjectedTurnStartIndex(entries, entryIndex, startIndex) {
     }
     return -1;
 }
-function findProjectedCutPoint(entries, startIndex, endIndex, keepRecentTokens) {
+function findProjectedCutPoint(entries, startIndex, endIndex, keepRecentTokens, model) {
     const cutPoints = [];
     for (let i = startIndex; i < endIndex; i++) {
         const entry = entries[i];
@@ -569,7 +538,7 @@ function findProjectedCutPoint(entries, startIndex, endIndex, keepRecentTokens) 
     let exceededBudget = false;
     let cutIndex = cutPoints[0];
     for (let i = endIndex - 1; i >= startIndex; i--) {
-        const messageTokens = entries[i].messages.reduce((sum, message) => sum + estimateTokens(message), 0);
+        const messageTokens = entries[i].messages.reduce((sum, message) => sum + estimateTokens(message, model), 0);
         if (messageTokens === 0)
             continue;
         accumulatedTokens += messageTokens;
@@ -609,7 +578,7 @@ function findProjectedCutPoint(entries, startIndex, endIndex, keepRecentTokens) 
         isSplitTurn: !startsTurn && turnStartIndex !== -1,
     };
 }
-export function prepareCompaction(pathEntries, settings) {
+export function prepareCompaction(pathEntries, settings, model) {
     if (pathEntries.length > 0 && pathEntries[pathEntries.length - 1].type === "compaction") {
         return undefined;
     }
@@ -627,8 +596,8 @@ export function prepareCompaction(pathEntries, settings) {
         boundaryStart = prevCompactionIndex + 1;
     }
     const boundaryEnd = projectedEntries.length;
-    const tokensBefore = estimateProjectedContextTokens(projection, pathEntries).tokens;
-    const cutPoint = findProjectedCutPoint(projectedEntries, boundaryStart, boundaryEnd, settings.keepRecentTokens);
+    const tokensBefore = estimateProjectedContextTokens(projection, pathEntries, model).tokens;
+    const cutPoint = findProjectedCutPoint(projectedEntries, boundaryStart, boundaryEnd, settings.keepRecentTokens, model);
     const firstKeptEntry = projectedEntries[cutPoint.firstKeptEntryIndex]?.sourceEntry;
     if (!firstKeptEntry?.id)
         return undefined;

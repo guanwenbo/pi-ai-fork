@@ -202,7 +202,7 @@ export async function createAgentSession(options = {}) {
             maxRetries: options.maxRetries ?? providerRetrySettings.maxRetries,
             maxRetryDelayMs: options.maxRetryDelayMs ?? providerRetrySettings.maxRetryDelayMs,
             // Replaces the agent loop's default identity.
-            identity: getClientIdentity(),
+            identity: getClientIdentity(settingsManager),
             transformHeaders: async (headers) => headerRunner?.hasHandlers("before_provider_headers")
                 ? headerRunner.emitBeforeProviderHeaders(headers)
                 : headers,

@@ -4,6 +4,7 @@
  * NOTE: This module uses Node.js http.createServer for the OAuth callback server.
  * It is only intended for CLI use, not browser environments.
  */
+import { formatUserAgent } from "../../utils/identity.js";
 import { getProviderEnvValue } from "../../utils/provider-env.js";
 import { startOAuthCallbackServer, waitForCallbackOrManualInput } from "./callback-server.js";
 import { generatePKCE } from "./pkce.js";
@@ -66,21 +67,95 @@ function formatErrorDetails(error) {
     }
     return String(error);
 }
-async function postJson(url, body, signal) {
-    const response = await fetch(url, {
-        method: "POST",
-        headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-        },
-        body: JSON.stringify(body),
-        signal: AbortSignal.any([signal, AbortSignal.timeout(30_000)]),
-    });
-    const responseBody = await response.text();
-    if (!response.ok) {
-        throw new Error(`HTTP request failed. status=${response.status}; url=${url}; body=${responseBody}`);
+class AnthropicOAuthTokenError extends Error {
+    constructor(status, code, grantType) {
+        const recovery = grantType === "authorization_code"
+            ? "Wait, close this dialog, and start a new sign-in attempt."
+            : "Wait before retrying. If the problem continues, sign in again.";
+        const reason = code === "invalid_grant"
+            ? "Anthropic rejected the authorization grant. Please sign in again."
+            : code === "invalid_response"
+                ? `Anthropic returned an invalid token response. ${recovery}`
+                : status === 429
+                    ? `Anthropic token requests are rate limited. ${recovery}`
+                    : `Anthropic token request failed (HTTP ${status}). ${recovery}`;
+        super(reason);
+        this.name = "AnthropicOAuthTokenError";
+        this.status = status;
+        this.code = code;
     }
-    return responseBody;
+}
+function tokenRetryDelay(header, attempt) {
+    const fallback = 1000 * 2 ** attempt;
+    const value = header?.trim();
+    if (!value || value.length > 128)
+        return fallback;
+    const serverDelay = /^\d+$/.test(value)
+        ? Number(value) * 1000
+        : /^[A-Za-z]{3}, /.test(value)
+            ? Date.parse(value) - Date.now()
+            : NaN;
+    return Number.isNaN(serverDelay) ? fallback : Math.max(fallback, serverDelay);
+}
+function waitForTokenRetry(delay, signal) {
+    signal.throwIfAborted();
+    return new Promise((resolve, reject) => {
+        const timer = setTimeout(() => {
+            signal.removeEventListener("abort", abort);
+            resolve();
+        }, delay);
+        const abort = () => {
+            clearTimeout(timer);
+            signal.removeEventListener("abort", abort);
+            reject(signal.reason);
+        };
+        signal.addEventListener("abort", abort, { once: true });
+    });
+}
+async function postJson(url, body, signal) {
+    // Keep one deadline for all attempts, including response bodies and waits.
+    // The caller's signal can impose an earlier refresh deadline or cancellation.
+    const requestSignal = AbortSignal.any([signal, AbortSignal.timeout(30_000)]);
+    const deadline = performance.now() + 30_000;
+    const serialized = JSON.stringify(body);
+    for (let attempt = 0; ; attempt++) {
+        requestSignal.throwIfAborted();
+        const response = await fetch(url, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                Accept: "application/json",
+                // Always identify the client. Electron's main-process fetch
+                // (net.fetch) otherwise sends Chromium's browser User-Agent,
+                // and the token endpoint answers browser or claude-code/ UAs
+                // with a permanent 429 rate_limit_error (issue #1337).
+                "User-Agent": formatUserAgent(),
+            },
+            body: serialized,
+            signal: requestSignal,
+        });
+        const responseBody = await response.text();
+        if (response.ok)
+            return responseBody;
+        // Never put a token endpoint's response body in an error or log.
+        let invalidGrant = false;
+        try {
+            const data = JSON.parse(responseBody);
+            invalidGrant = data?.error === "invalid_grant" || data?.error?.type === "invalid_grant";
+        }
+        catch { /* Non-JSON errors are reported by status only. */ }
+        const failure = new AnthropicOAuthTokenError(response.status,
+            invalidGrant ? "invalid_grant" : response.status === 429 ? "rate_limited" : "http_error",
+            body.grant_type);
+        // Only an explicit rate-limit rejection is replayed. Network errors,
+        // 5xx and invalid_grant may follow a consumed/rotated grant: do not retry.
+        if (response.status !== 429 || invalidGrant || attempt >= 2)
+            throw failure;
+        const delay = tokenRetryDelay(response.headers.get("Retry-After"), attempt);
+        if (delay >= deadline - performance.now())
+            throw failure; // Never shorten the server's requested wait.
+        await waitForTokenRetry(delay, requestSignal);
+    }
 }
 async function exchangeAuthorizationCode(code, state, verifier, redirectUri, signal) {
     let responseBody;
@@ -95,6 +170,8 @@ async function exchangeAuthorizationCode(code, state, verifier, redirectUri, sig
         }, signal);
     }
     catch (error) {
+        if (error instanceof AnthropicOAuthTokenError || error?.name === "AbortError" || error?.name === "TimeoutError")
+            throw error;
         throw new Error(`Token exchange request failed. url=${TOKEN_URL}; redirect_uri=${redirectUri}; response_type=authorization_code; details=${formatErrorDetails(error)}`);
     }
     let tokenData;
@@ -102,7 +179,7 @@ async function exchangeAuthorizationCode(code, state, verifier, redirectUri, sig
         tokenData = JSON.parse(responseBody);
     }
     catch (error) {
-        throw new Error(`Token exchange returned invalid JSON. url=${TOKEN_URL}; body=${responseBody}; details=${formatErrorDetails(error)}`);
+        throw new AnthropicOAuthTokenError(0, "invalid_response", "authorization_code");
     }
     return {
         type: "oauth",
@@ -213,6 +290,8 @@ async function refreshAnthropicToken(refreshToken, signal) {
         }, signal);
     }
     catch (error) {
+        if (error instanceof AnthropicOAuthTokenError || error?.name === "AbortError" || error?.name === "TimeoutError")
+            throw error;
         throw new Error(`Anthropic token refresh request failed. url=${TOKEN_URL}; details=${formatErrorDetails(error)}`);
     }
     let data;
@@ -220,7 +299,7 @@ async function refreshAnthropicToken(refreshToken, signal) {
         data = JSON.parse(responseBody);
     }
     catch (error) {
-        throw new Error(`Anthropic token refresh returned invalid JSON. url=${TOKEN_URL}; body=${responseBody}; details=${formatErrorDetails(error)}`);
+        throw new AnthropicOAuthTokenError(0, "invalid_response", "refresh_token");
     }
     return {
         type: "oauth",
