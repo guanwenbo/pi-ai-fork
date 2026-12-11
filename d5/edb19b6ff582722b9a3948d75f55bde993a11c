@@ -1,0 +1,82 @@
+.npmrc
+  h_b98c004121ae66 1-2
+packages/coding-agent/package.json
+  h_b98c004121ae66 2-97
+packages/ai/dist/api/openai-responses.js
+  h_b98c004121ae66 1-2,134,136,153-155,183-187,189,207,219,290-295,320-323
+packages/ai/dist/providers/compat-schema.d.ts
+  h_b98c004121ae66 77,216,388
+pnpm-workspace.yaml
+  h_b98c004121ae66 1-3
+packages/coding-agent/dist/core/compaction/utils.js
+  h_b98c004121ae66 5,119,128-134,142-144
+packages/coding-agent/dist/core/sdk.js
+  h_b98c004121ae66 205
+packages/coding-agent/dist/core/compaction/branch-summarization.d.ts
+  h_b98c004121ae66 9,92
+packages/coding-agent/dist/core/compaction/branch-summarization.js
+  h_b98c004121ae66 102,138,202
+packages/ai/dist/utils/estimate.d.ts
+  h_b98c004121ae66 1,15-17
+packages/coding-agent/dist/core/client-identity.js
+  h_b98c004121ae66 16-19,21-22,26
+packages/ai/dist/api/mistral-conversations.js
+  h_b98c004121ae66 633-635
+packages/coding-agent/dist/core/client-identity.d.ts
+  h_b98c004121ae66 14-16
+packages/ai/dist/index.d.ts
+  h_b98c004121ae66 39-41
+packages/ai/dist/api/azure-openai-responses.js
+  h_b98c004121ae66 1-2,46,48-49,67-68,94-98,100,107,122,166-169,191-194
+packages/ai/dist/api/openai-codex-responses.js
+  h_b98c004121ae66 433-437
+packages/ai/dist/utils/estimate.js
+  h_b98c004121ae66 2-3,9-10,16-23,30,32-46,48-63,65-66,68,73-76,79,81-82,86,91-102,104-108,113
+packages/ai/dist/api/openai-completions.js
+  h_b98c004121ae66 986-988,997-1000,1002-1005,1073-1114,1290-1292,1346-1347
+pnpm-lock.yaml
+  h_b98c004121ae66 1-2169
+packages/coding-agent/dist/core/bug-report.js
+  h_b98c004121ae66 235,240,252
+packages/coding-agent/dist/utils/tool-result-images.js
+  h_b98c004121ae66 30-32
+packages/agent-core/dist/agent.js
+  h_b98c004121ae66 1,370,379-380
+packages/ai/dist/auth/oauth/anthropic.js
+  h_b98c004121ae66 7,70-112,114-157,173-174,182,293-294,302
+packages/agent-core/dist/agent-loop.js
+  h_b98c004121ae66 303-308
+packages/ai/dist/api/anthropic-messages.js
+  h_b98c004121ae66 1-3,488,490-492,541-542,558-561,671-703,709,713,720,724,731,735-747,755-767,881-887,915,949,1148-1156,1362-1370
+packages/coding-agent/dist/core/compaction/compaction.d.ts
+  h_b98c004121ae66 9,53,55,63-64,66,96,137
+packages/coding-agent/dist/core/compaction/compaction.js
+  h_b98c004121ae66 7,9-10,103-104,106-107,112,124,134-135,160,163,198,201-206,223,306,316,527,541,581,599-600
+packages/coding-agent/dist/core/agent-session.js
+  h_b98c004121ae66 82,85,493,665,2390,2447,2630,2634,2680,2736,3674
+packages/agent-core/package.json
+  h_b98c004121ae66 2-49
+packages/ai/dist/api/openai-responses-shared.js
+  h_b98c004121ae66 1,104,283-289,496-517,600,604,624,628,636,640,644-664,669,673,681-682,762-773,777-780
+packages/ai/dist/providers/compat-schema.js
+  h_b98c004121ae66 117-119
+packages/ai/dist/types.d.ts
+  h_b98c004121ae66 263-264,307-330,429,444-445,689-692,732-733
+packages/ai/dist/api/simple-options.js
+  h_b98c004121ae66 16,48
+packages/ai/dist/index.js
+  h_b98c004121ae66 24-25
+.gitignore
+  h_b98c004121ae66 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d5edb19b6ff582722b9a3948d75f55bde993a11c",
+  "prompts": {},
+  "humans": {
+    "h_b98c004121ae66": {
+      "author": "gwbgwb <guanwenbo@jd.com>"
+    }
+  }
+}
